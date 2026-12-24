@@ -20,12 +20,15 @@ button{font:inherit;cursor:pointer}
 <body>
 <style>
 header{padding:28px 16px 18px;max-width:860px;margin:0 auto}
-.chapnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.chapnav a,.chapnav span{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:99px;font-size:14px;font-weight:800;text-decoration:none;background:var(--card);color:var(--acc2);border:1px solid var(--line)}.chapnav a:hover{border-color:var(--acc2)}.chapnav .cur{background:var(--acc);color:#fff;border-color:var(--acc)}
+.chapnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.chapnav a,.chapnav span,.chapnav button{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:99px;font-size:14px;font-weight:800;text-decoration:none;background:var(--card);color:var(--acc2);border:1px solid var(--line)}.chapnav a:hover{border-color:var(--acc2)}.chapnav .skip{margin-left:auto;background:transparent;border-style:dashed;cursor:pointer;font-family:inherit}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;padding:16px;z-index:100}.modal[hidden]{display:none}.modal .box{background:var(--card);color:inherit;border:1px solid var(--line);border-radius:14px;max-width:420px;width:100%;padding:20px;box-shadow:0 10px 40px rgba(0,0,0,.4)}.modal h2{margin:0 0 8px;font-size:19px}.modal p{margin:0 0 16px;line-height:1.45}.modal .go{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.modal .go>*{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.chapnav .cur{background:var(--acc);color:#fff;border-color:var(--acc)}
 header h1{font-size:clamp(30px,6vw,46px)}
 header p{margin:6px 0 0;color:var(--mut)}
 </style>
 <header>
   <nav id="chapnav" class="chapnav" aria-label="Chapters"></nav>
+  <div id="skipdlg" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="skiph"><div class="box"><h2 id="skiph"></h2><p id="skipp"></p><div class="go"><button class="ghost" data-act="skipno">Cancel</button><a class="primary" id="skipyes" data-act="skipyes" href="#"></a></div></div></div>
   <h1>Prologue checklist</h1>
   <p>Trails in the Sky 2nd Chapter. Only the step you're on is shown. Finish it to reveal the next one. Blurred text and ⚠ sections are spoilers; click to reveal them.</p>
   <p class="legend"><span><img src="https://cdn.staticneo.com/ew/e/ec/Sky1st_Icon_426.png" alt="">Story</span><span><img src="https://cdn.staticneo.com/ew/6/63/Sky1st_Icon_427.png" alt="">Optional</span><span><img src="https://cdn.staticneo.com/ew/4/49/Sky1st_Icon_428.png" alt="">Sub event</span><span><img src="https://cdn.staticneo.com/ew/8/81/Sky1st_Icon_440.png" alt="">Recommended</span></p>
@@ -308,7 +311,7 @@ function card(i,viewing){
 function chapnav(){
   const el=$('chapnav');if(!el||typeof NAV==='undefined')return;
   const g=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
-  el.innerHTML=NAV.filter((x,i)=>x.always||x.id===CUR||g(x.key)||(i>0&&g('tits2-done-'+NAV[i-1].id))).map(x=>x.id===CUR?`<span class="cur" aria-current="page">${x.label}</span>`:`<a href="${x.href}"${x.ext?' target="_blank" rel="noopener"':''}>${x.label}</a>`).join('');
+  el.innerHTML=NAV.filter((x,i)=>x.always||x.id===CUR||g(x.key)||(i>0&&g('tits2-done-'+NAV[i-1].id))).map(x=>x.id===CUR?`<span class="cur" aria-current="page">${x.label}</span>`:`<a href="${x.href}"${x.ext?' target="_blank" rel="noopener"':''}>${x.label}</a>`).join('')+((typeof NEXT!=='undefined'&&NEXT&&st.cur<S.length)?`<button class="skip" data-act="skip">Next chapter →</button>`:'');
 }
 function render(){
   const n=S.length,c=Math.min(st.cur,n);
@@ -328,6 +331,7 @@ function render(){
 
 document.addEventListener('click',e=>{
   const t=e.target;
+  if(t.id==='skipdlg'){t.hidden=true;return}
   if(t.closest('#lb')){$('lb').classList.remove('on');return}
   const s=t.closest('.sp');
   if(s&&!s.classList.contains('on')){s.classList.add('on');e.preventDefault();return}
@@ -335,6 +339,9 @@ document.addEventListener('click',e=>{
   const v=t.closest('[data-view]');
   if(v){st.views[+v.dataset.view]=1;save();render();return}
   const a=t.closest('[data-act]');if(!a)return;
+  if(a.dataset.act==='skip'){$('skiph').textContent=`Done with ${TITLE}?`;$('skipp').textContent=`All remaining steps in ${TITLE} will be marked as completed, and you'll go to ${NEXT.label}.`;const y=$('skipyes');y.textContent=`Yes, go to ${NEXT.label}`;y.href=NEXT.href;if(NEXT.ext){y.target='_blank';y.rel='noopener'}$('skipdlg').hidden=false;y.focus();return}
+  if(a.dataset.act==='skipno'){$('skipdlg').hidden=true;return}
+  if(a.dataset.act==='skipyes'){st.cur=S.length;save();try{localStorage.setItem('tits2-done-'+CUR,'1')}catch(e){}$('skipdlg').hidden=true;render();return}
   const act=a.dataset.act;
   if(act==='next'){st.cur=Math.min(st.cur+1,S.length)}
   if(act==='undo'){st.cur=Math.max(st.cur-1,0);delete st.views[st.cur]}
@@ -346,6 +353,7 @@ document.addEventListener('click',e=>{
   if(act!=='close')$('app').querySelector('.card:not(.viewing)')?.scrollIntoView({behavior:'smooth',block:'start'});
 });
 document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&!$('skipdlg').hidden){$('skipdlg').hidden=true;return}
   if(e.key==='Escape')$('lb').classList.remove('on');
   const s=e.target.closest?.('.sp');if(s&&(e.key==='Enter'||e.key===' ')){s.classList.add('on');e.preventDefault()}
 });

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trails in the Sky 2nd Chapter, Chapter 3 checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#cfe9f7,#0a1f33);--card:light-dark(#ffffff,#112c46);--ink:light-dark(#0b2540,#e6f2fb);--mut:light-dark(#4a6680,#9db8cf);--acc:#e8552b;--acc2:light-dark(#1f6fb2,#6fb7ef);--line:light-dark(#d5e4ef,#21415f);--ok:light-dark(#2d8a4e,#5cc985);--tint:light-dark(#f2f8fc,#0d2338)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Philosopher,Georgia,serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding:28px 16px 18px;max-width:860px;margin:0 auto}
+.chapnav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.chapnav a,.chapnav span{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:99px;font-size:14px;font-weight:800;text-decoration:none;background:var(--card);color:var(--acc2);border:1px solid var(--line)}.chapnav a:hover{border-color:var(--acc2)}.chapnav .cur{background:var(--acc);color:#fff;border-color:var(--acc)}
+header h1{font-size:clamp(30px,6vw,46px)}
+header p{margin:6px 0 0;color:var(--mut)}
+</style>
+<header>
+  <nav id="chapnav" class="chapnav" aria-label="Chapters"></nav>
+  <h1>Chapter 3 checklist</h1>
+  <p>Trails in the Sky 2nd Chapter. Only the step you're on is shown. Finish it to reveal the next one. Blurred text and ⚠ sections are spoilers; click to reveal them.</p>
+  <p class="legend"><span><img src="https://cdn.staticneo.com/ew/e/ec/Sky1st_Icon_426.png" alt="">Story</span><span><img src="https://cdn.staticneo.com/ew/6/63/Sky1st_Icon_427.png" alt="">Optional</span><span><img src="https://cdn.staticneo.com/ew/4/49/Sky1st_Icon_428.png" alt="">Sub event</span><span><img src="https://cdn.staticneo.com/ew/8/81/Sky1st_Icon_440.png" alt="">Recommended</span></p>
+</header>
+
+<style>
+main{max-width:860px;margin:0 auto;padding:0 16px 60px}
+.done{list-style:none;margin:0 0 14px;padding:0}
+.done li>button{display:flex;gap:10px;align-items:center;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:10px 4px;color:var(--mut);min-height:44px}
+.done li>button:hover{color:var(--ink)}
+.tick{flex:none;width:22px;height:22px;border-radius:50%;background:var(--ok);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:800}
+.num{flex:none;font-size:12px;font-weight:800;color:var(--acc2);min-width:52px}
+.zone{font-size:12px;font-weight:800;color:var(--acc2);margin:18px 0 2px}
+.card{background:var(--card);border-radius:16px;padding:22px;box-shadow:0 6px 30px rgb(0 40 80 / .12);border-top:6px solid var(--acc)}
+.card.viewing{border-top-color:var(--acc2);margin:8px 0}
+.loc{font-size:13px;font-weight:800;color:var(--acc2)}
+.card h2{font-size:clamp(24px,4.5vw,32px);margin:4px 0 12px}
+.card p{margin:0 0 10px}
+.card ul.plain{margin:0 0 10px;padding-left:20px}
+.card ul.plain li{margin:4px 0}
+.tip{border-left:4px solid var(--acc2);padding:6px 12px;margin:10px 0;font-size:15px;color:var(--mut)}
+.tip b{color:var(--ink)}
+.subs{list-style:none;padding:0;margin:12px 0}
+.subs li label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+.subs input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--ok)}
+.opt{font-size:11px;font-weight:800;color:#fff;background:var(--mut);border-radius:4px;padding:1px 5px;margin-right:4px}
+details{border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:0 14px;background:var(--tint)}
+summary{cursor:pointer;font-weight:800;padding:11px 0;min-height:44px}
+details>div{padding-bottom:14px;font-size:15px}
+details.spoil{border-color:var(--acc)}
+details.spoil summary::before{content:"⚠ ";color:var(--acc)}
+.sp{background:var(--ink);color:transparent;border-radius:4px;padding:0 4px;cursor:pointer;transition:background .2s,color .2s;user-select:none}
+.sp:hover{background:var(--mut)}
+.sp:not(.on),.sp:not(.on) *{color:transparent!important;text-decoration-color:transparent!important}
+.sp:not(.on) img{visibility:hidden}
+.sp.on{background:light-dark(#ffe6dc,#4a2418);color:var(--ink);user-select:auto;cursor:text}
+.shot{display:block;margin:10px 0}
+.shot img{display:block;width:100%;max-width:560px;height:auto;border-radius:8px;border:1px solid var(--line);cursor:zoom-in;background:var(--line)}
+.shot span{display:block;font-size:13px;color:var(--mut);margin-top:3px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.pair .shot{margin:0}
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px;margin-bottom:6px}.maps .shot{margin:0}.maps img{max-height:520px;object-fit:contain;background:#000}
+.scroll{overflow-x:auto;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{border-bottom:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+th{font-weight:800;background:var(--line)}
+.boss th.nm{background:var(--acc);color:#fff;font-size:15px}
+.go{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.go button{border:0;border-radius:10px;padding:12px 18px;min-height:44px;font-weight:800}
+.primary{background:var(--acc);color:#fff;flex:1}
+.ghost{background:var(--line);color:var(--ink)}
+.nextbtn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:10px;padding:12px 18px;min-height:44px;font-weight:800}
+.fin{text-align:center;padding:30px 10px}
+.bar2{position:sticky;top:8px;z-index:3;display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin-bottom:6px}.bar2 button{box-shadow:0 2px 10px rgb(0 40 80 / .18)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.go .small,.small{border:0;border-radius:8px;padding:8px 12px;min-height:36px;font-size:13px;font-weight:800}
+.fin h2{font-size:34px;margin-bottom:8px}
+
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;font-weight:700}
+.legend span{display:inline-flex;align-items:center;gap:6px}.legend img{width:22px;height:22px}
+img.mk{width:28px;height:28px;vertical-align:-4px;margin-right:8px}
+.done img.mk{width:20px;height:20px;margin:0}
+a.pic{color:var(--acc2);font-weight:700;text-decoration:underline dotted;text-underline-offset:3px}
+a.pic::after{content:" ↗";font-size:.8em}
+.hdr,.tag{display:inline-block;font:800 13px/1 "Nunito Sans",sans-serif;letter-spacing:.02em;color:#fff;background:#38536d;border-radius:6px;padding:6px 10px}
+.hdr{display:block;margin:14px 0 6px;font-size:14px;border-left:6px solid var(--acc);border-radius:4px}
+.tag{margin-right:8px;font-size:12px;padding:4px 8px;vertical-align:1px}
+.t-map{background:#0f5c8a}.t-miss{background:#c62f2f}.t-field{background:#2a7a4b}.t-tre{background:#a5701a}.t-en{background:#6b3fa0}.t-fish{background:#1f6fb2}.t-boss{background:#e8552b}.t-nav{background:#4a6680}.t-quest{background:#2a8a8a}.t-tro{background:#8a6d1a}.t-prog{background:#38536d}
+
+html{-webkit-text-size-adjust:100%}
+.boss td,.boss th{white-space:nowrap}.boss small{font-weight:600;white-space:normal}
+@media(max-width:600px){
+ header{padding:20px 12px 12px} main{padding:0 8px 48px} footer{padding:0 12px 32px}
+ .card{padding:16px 12px;border-radius:12px}
+ details{padding:0 10px} details>div{font-size:14.5px}
+ table{font-size:13px} td,th{padding:4px 6px}
+ .boss small{display:block;font-size:11px}
+ .tip{padding:6px 10px}
+ .legend{gap:4px 12px;font-size:13px}
+ .shot img{max-width:100%}
+}
+#lb{position:fixed;inset:0;background:rgb(0 0 0 / .85);display:none;place-items:center;padding:16px;z-index:9;cursor:zoom-out}
+#lb.on{display:grid}
+#lb img{max-width:100%;max-height:90vh;border-radius:8px}
+footer{max-width:860px;margin:0 auto;padding:0 16px 40px;font-size:13px;color:var(--mut)}
+footer a{color:var(--acc2)}
+</style>
+<main id="app"></main>
+<div id="lb" role="dialog" aria-label="Enlarged screenshot"><img alt=""></div>
+<footer>Steps, tables and screenshots from the <a href="https://www.neoseeker.com/trails-in-the-sky-2nd-chapter/walkthrough">Neoseeker walkthrough</a>, condensed for personal use. Spoilers are hidden where that guide hides them. Your progress is saved in this browser. <button class="ghost" id="reset" style="border:0;border-radius:8px;padding:6px 10px;margin-left:6px">Reset progress</button></footer>
+
+<script>
+{
+const CDN='https://cdn.staticneo.com/ew/';const I=(p,l)=>{const n=p.split('/').pop();const full=CDN+p;const src=/\.jpe?g$/i.test(n)?CDN+'thumb/'+p+'/730px-'+n:full;return `<span class="shot"><img src="${src}" data-full="${full}" onerror="if(this.src!==this.dataset.full)this.src=this.dataset.full" alt="${l}" loading="lazy"><span>${l}</span></span>`};
+const LK={"On the Balcony of the Bracer Guild.": "https://cdn.staticneo.com/ew/3/3c/FieldItem1RolentSCR.jpg", "On the Balcony of the Southwest Private Residence.": "https://cdn.staticneo.com/ew/f/fd/FieldItem2RolentSCR.jpg", "Near the tree by the Mayor's Residence.": "https://cdn.staticneo.com/ew/6/68/FieldItem3RolentSCR.jpg", "Talk to Phyllis in the Lodge.": "https://cdn.staticneo.com/ew/9/90/RecipeBookLocationSCR.jpg", "Purchase from Phyllis' Kitchen.": "https://cdn.staticneo.com/ew/0/00/PhyllisKitchenSCR.jpg", "Treasure Chest in Balstar Channel.": "https://cdn.staticneo.com/ew/2/21/Treasure12SCR.jpg", "Found in the north ledge of the training grounds.": "https://cdn.staticneo.com/ew/6/6e/FieldItem1LeLocleSCR.jpg", "On a bed in one of the upstairs rooms.": "https://cdn.staticneo.com/ew/3/35/GamblerJack1SCR.jpg", "Purchase from Landing Port Waiting Room.": "https://cdn.staticneo.com/ew/9/98/LandingPortWaitingRoomSCR.jpg", "Story Event in Airliner Linde.": "https://cdn.staticneo.com/ew/3/37/ProgressRodLocationSCR.jpg", "On the airship landing port, by the bottom dock.": "https://cdn.staticneo.com/ew/3/30/FieldItem1Grancel.jpg", "Exchange Medals at Lavantar Bar &amp; Casino.": "https://cdn.staticneo.com/ew/1/1b/LavantarBarandCasinoExchangeSCR.jpg", "Purchase from Lavantar Casino &amp; Bar in the North Block.": "https://cdn.staticneo.com/ew/7/7e/LavantarCasinoandBarSCR.jpg", "Purchase from Aqua Rossa Bar in the South Block.": "https://cdn.staticneo.com/ew/7/76/AquaRossaBarSCR.jpg", "Purchase from O'Neil Duty-Free Shop in the North Block.": "https://cdn.staticneo.com/ew/3/38/OneilDutyFreeShopSCR.jpg", "Found by the tree facing the septian church.": "https://cdn.staticneo.com/ew/3/3f/FieldItem2Ruan.jpg", "Under the ledge by the north entrance.": "https://cdn.staticneo.com/ew/1/1c/FieldItem1Ruan.jpg", "Found on the balcony of the topmost room of Hotel Blanche.": "https://cdn.staticneo.com/ew/d/d2/FieldItem20Ruan.jpg", "Found in the patio outside of Lavantar Casino &amp; Bar.": "https://cdn.staticneo.com/ew/4/46/FieldItem5Ruan.jpg", "Northeastern corner of the Landing Port.": "https://cdn.staticneo.com/ew/a/a0/FieldItem19Ruan.jpg", "West part of the harbor, behind the crane.": "https://cdn.staticneo.com/ew/8/81/FieldItem3Ruan.jpg", "East part of the harbor, behind the crates.": "https://cdn.staticneo.com/ew/a/ad/FieldItem4Ruan.jpg", "On the ledge on the west side, near Ruan's entrance.": "https://cdn.staticneo.com/ew/1/1f/FieldItem6Ruan.jpg", "Hidden behind two red boxes on the north beach.": "https://cdn.staticneo.com/ew/b/b1/FieldItem7Ruan.jpg", "Behind the tree logs after the north beach.": "https://cdn.staticneo.com/ew/6/6f/FieldItem8Ruan.jpg", "South of Mercia Orphanage's entrance.": "https://cdn.staticneo.com/ew/a/a7/FieldItemRuan22SCR.jpg", "Go near the bench by the windmill.": "https://cdn.staticneo.com/ew/1/14/BencheventSCR.jpg", "Purchase from Fiore's General Goods.": "https://cdn.staticneo.com/ew/3/39/FioresGeneralGoodsSCR.jpg", "Purchase from Rex in The White Magnolia.": "https://cdn.staticneo.com/ew/2/2f/WhiteMagnoliaSCR.jpg", "On the right side of The White Magnolia (Inn), behind the boxes.": "https://cdn.staticneo.com/ew/7/77/FieldItem9Ruan.jpg", "Stuck between the windmill house.": "https://cdn.staticneo.com/ew/3/39/FieldItem10Ruan.jpg", "Hidden behind a tree log as the path heads south.": "https://cdn.staticneo.com/ew/e/e8/FieldItem11Ruan.jpg", "At the very northwest point before Krone Trail.": "https://cdn.staticneo.com/ew/d/d6/FieldItem12Ruan.jpg", "Highest point of the lighthouse on top of the ladders.": "https://cdn.staticneo.com/ew/b/b8/FieldItem23RuanSCR.jpg", "Below the ladder area, hidden around the bushes.": "https://cdn.staticneo.com/ew/9/9c/FieldItem13Ruan.jpg", "Inside the Water Cave, on the left side of the wall.": "https://cdn.staticneo.com/ew/3/38/FieldItem14Ruan.jpg", "On a tiny ledge towards the east wall.": "https://cdn.staticneo.com/ew/0/0e/FieldItem16Ruan.jpg", "At the top of the ledge near the Curia Balm treasure.": "https://cdn.staticneo.com/ew/6/67/FieldItem17Ruan.jpg", "Below the tree right after the first treasure chest.": "https://cdn.staticneo.com/ew/1/10/FieldItem22Ruan.jpg", "Found on the north wall by the Sapphirl Tower area.": "https://cdn.staticneo.com/ew/a/aa/FieldItem23Ruan.jpg", "To the left of Air-Letten's front entrance.": "https://cdn.staticneo.com/ew/d/df/FieldItem24Ruan.jpg", "On the left side of Sapphirl Tower.": "https://cdn.staticneo.com/ew/a/a2/FieldItem25Ruan.jpg", "Treasure Chest in Sapphirl Tower.": "https://cdn.staticneo.com/ew/b/ba/Treasure63SCR.jpg", "Purchase from the Air-Letten Cafeteria.": "https://cdn.staticneo.com/ew/2/28/Air-LettenCafeteriaSCR.jpg", "On the dock behind the Mayor's Residence, accessible after completing the quest.": "https://cdn.staticneo.com/ew/7/7a/FieldItem18Ruan.jpg", "Purchase from the Jenis Cafeteria.": "https://cdn.staticneo.com/ew/4/4c/JenisCafeteriaSCR.jpg", "Southeast area, accessed via the Schoolhouse's east exit.": "https://cdn.staticneo.com/ew/f/fc/FieldItem26RuanSCR.jpg"},TR={"1": "https://cdn.staticneo.com/ew/7/75/Treasure1SCR.jpg", "2": "https://cdn.staticneo.com/ew/5/51/Treasure2SCR.jpg", "3": "https://cdn.staticneo.com/ew/9/9e/Treasure3SCR.jpg", "4": "https://cdn.staticneo.com/ew/4/4c/Treasure6SCR.jpg", "5": "https://cdn.staticneo.com/ew/1/12/Treasure4SCR.jpg", "6": "https://cdn.staticneo.com/ew/7/77/Treasure5SCR.jpg", "7": "https://cdn.staticneo.com/ew/3/36/Treasure7SCR.jpg", "8": "https://cdn.staticneo.com/ew/4/4f/Treasure8SCR.jpg", "9": "https://cdn.staticneo.com/ew/7/7b/Treasure9SCR.jpg", "10": "https://cdn.staticneo.com/ew/a/ab/Treasure14SCR.jpg", "11": "https://cdn.staticneo.com/ew/5/55/Treasure11SCR.jpg", "12": "https://cdn.staticneo.com/ew/2/21/Treasure12SCR.jpg", "13": "https://cdn.staticneo.com/ew/6/61/Treasure13SCR.jpg", "14": "https://cdn.staticneo.com/ew/5/5f/Treasure10SCR.jpg", "15": "https://cdn.staticneo.com/ew/0/0c/Treasure15SCR.jpg", "16": "https://cdn.staticneo.com/ew/f/fa/Treasure16SCR.jpg", "17": "https://cdn.staticneo.com/ew/5/5f/Treasure17SCR.jpg", "18": "https://cdn.staticneo.com/ew/4/4f/Treasure18SCR.jpg", "19": "https://cdn.staticneo.com/ew/9/97/Treasure19SCR.jpg", "20": "https://cdn.staticneo.com/ew/6/66/Treasure20SCR.jpg", "21": "https://cdn.staticneo.com/ew/b/b7/Treasure21SCR.jpg", "22": "https://cdn.staticneo.com/ew/3/3e/Treasure22SCR.jpg", "23": "https://cdn.staticneo.com/ew/a/ab/Treasure23SCR.jpg", "24": "https://cdn.staticneo.com/ew/f/f1/Treasure24SCR.jpg", "25": "https://www.neoseeker.com/trails-in-the-sky-2nd-chapter/File:Treasure25SCR.jpg", "26": "https://cdn.staticneo.com/ew/7/7e/Treasure26SCR.jpg", "27": "https://cdn.staticneo.com/ew/1/16/Treasure27SCR.jpg", "28": "https://cdn.staticneo.com/ew/0/05/Treasure28SCR.jpg", "29": "https://cdn.staticneo.com/ew/6/65/Treasure29SCR.jpg", "51": "https://cdn.staticneo.com/ew/0/06/Treasure51SCR.jpg", "63": "https://cdn.staticneo.com/ew/b/ba/Treasure63SCR.jpg", "82": "https://cdn.staticneo.com/ew/a/a4/Treasure82SCR.jpg"};
+const A=(t,h)=>`<a class="pic" href="${h}" target="_blank" rel="noopener">${t}</a>`;
+const lk=c=>{for(const k in LK){if(c===k||c.startsWith(k))return A(k,LK[k])+c.slice(k.length)}return c};
+const T=(head,rows)=>`<div class="scroll"><table><tr>${head.split('|').map(h=>`<th>${h}</th>`).join('')}</tr>${rows.split('\n').map(r=>{const c=r.split('|');const m=/^(\d+)\/566$/.exec(c[0]);return `<tr>${c.map((x,i)=>`<td>${m&&i===2&&TR[m[1]]?A(x,TR[m[1]]):lk(x)}</td>`).join('')}</tr>`}).join('')}</table></div>`;
+const H=t=>`<div class="hdr">${t}</div>`;
+const ICON={story:['Sky1st_Icon_426.png','Story'],opt:['Sky1st_Icon_427.png','Optional'],sub:['Sky1st_Icon_428.png','Sub event'],rec:['Sky1st_Icon_440.png','Recommended']};
+const ic=k=>k&&ICON[k]?`<img class="mk" src="https://cdn.staticneo.com/ew/${({'Sky1st_Icon_426.png':'e/ec/','Sky1st_Icon_427.png':'6/63/','Sky1st_Icon_428.png':'4/49/','Sky1st_Icon_440.png':'8/81/'})[ICON[k][0]]}${ICON[k][0]}" alt="${ICON[k][1]}" title="${ICON[k][1]}">`:'';
+const TAGS=[[/^Collectible|^Recipe|shop items/i,'Missables','miss'],[/^Field item/i,'Field Item List','field'],[/^Treasure/i,'Treasure List','tre'],[/^Enem/i,'Enemy List','en'],[/^Fishing/i,'Fishing Spots','fish'],[/^Boss|story spoilers/i,'Boss Encounter','boss'],[/route/i,'Navigation Instructions','nav'],[/^Quest card|Monster:|location$/i,'Side Quest','quest'],[/^Trophy/i,'Trophy','tro'],[/^Casino/i,'Mini-games','fish'],[/answers/i,'Answers','boss'],[/^BP breakdown/i,'Progression Tracker','prog']];
+const tag=l=>{for(const [r,n,c] of TAGS)if(r.test(l))return `<span class="tag t-${c}">${n}</span>`;return ''};
+const BOSS=list=>`<div class="scroll"><table class="boss">${list.map(([n,hp,st,df,at,ad,spd,ele,drop])=>`<tr><th class="nm" colspan="5">${n}</th></tr><tr><th>HP</th><th>STR / DEF</th><th>ATS / ADF</th><th>SPD</th><th>Ele. efficacy<br><small>Earth / Water / Fire / Wind</small></th></tr><tr><td>${hp}</td><td>${st} / ${df}</td><td>${at} / ${ad}</td><td>${spd}</td><td>${ele}</td></tr>${drop?`<tr><th>Drop</th><td colspan="4">${drop}</td></tr>`:''}`).join('')}</table></div>`;
+const QUEST=(c,r,bp,d,n,q)=>T("Client|Reward|BP|Duration|Quest #",`${c}${q?' ('+A('Quest Description',(q.startsWith('http')?'':'https://cdn.staticneo.com/ew/')+q)+')':''}|${r}|${bp}|${d}|${n}`);
+const TITLE='Chapter 3';
+const KEY='tits2-ch3';
+const PA=(u,t)=>`<a class='pic' href='https://cdn.staticneo.com/ew/${u}' target='_blank' rel='noopener'>${t}</a>`;
+const S=[
+{a:"Zeiss",t:"Regroup in Zeiss",k:"story",m:[I('5/56/ZeissImageFCR.png','Zeiss')],
+ b:`<p>When you regain control, pick your two remaining party members. Zin has joined, so ${PA('8/85/BellStationSCR.jpg','Bell Station')} now sells a hair colour for him. Bell Station also sells <b>Gambler Jack - Vol. 3</b> if you missed it in Chapter 2. Anton and Ricky are still at Sanktheim Gate if you want their chat.</p><p>Before leaving for Grancel, check the Bracer Guild bulletin board for one more Zeiss quest.</p>`,
+ subs:["Zin - Silver Hair costume (Bell Station)","Gambler Jack - Vol. 3 (Bell Station), if you missed it"],
+ info:[{l:"Collectibles (missable)",h:T("Type|Item Name|Location",`Costume|Zin - Silver Hair|<a class='pic' href='https://cdn.staticneo.com/ew/8/85/BellStationSCR.jpg' target='_blank' rel='noopener'>Purchase from Bell Station.</a>`)},
+ {l:"Quest card: new quest",h:T("Quest Name|Location|Term",`Guest Gone Missing|Bracer Guild|Short`)}]},
+{a:"Zeiss",t:"Guest Gone Missing",k:"opt",
+ b:`<p>Accept it from ${PA('4/40/MartinaLocationSCR.jpg','Martina')} at the Zahnrad Hotel reception. <b>Equip Lily Necklace+ on everyone before you set off.</b></p><p>The quest takes you into <b>Kaldia Limestone Cave</b>, now open off Kaldia Tunnel. A Kaldia Tunnel chest you couldn't reach before is now open too: <b>${PA('8/8c/Treasure135SCR.jpg','All Sepith x100')}</b>.</p>`,
+ subs:["Kaldia Tunnel: "+PA('8/8c/Treasure135SCR.jpg','All Sepith x100')+" (chest 135)"],
+ info:[{l:"Quest card",h:QUEST('Zahnrad Hotel','2000 Mira','5 BP','Short','28','b/b4/GuestGoneMissingQuestSCR.jpg')}]},
+{a:"Kaldia Limestone Cave",t:"Explore Kaldia Limestone Cave",k:"opt",m:[I('f/f9/KaldiaLimeStoneCaveMapSCR.png','Kaldia Limestone Cave map')],
+ b:`<p>As in the first game, the cave is full of Pengus. There are two fishing spots, one reachable only after the quest. Neither has Rank A fish.</p>`,
+ subs:["Chests 136–143","Field: "+PA('f/f8/LimestoneCaveFieldItemSCR.jpg','Sepith Mass x150')+" (end of the northeastern branch)"],
+ info:[{l:"Treasure chests (135–143)",h:T("#|Type|Item Name|Notes",`135|Sepith|All Sepith x100|Kaldia Tunnel
+136|Healing Item|Teara Balm|<b>New Game+</b>: Tear All Balm
+137|Droplet|Droplet of Life|
+138|Droplet|Droplet of Defense|
+139|Quartz|Onyx Guard|
+140|Droplet|Droplet of Strength|
+141|Droplet|Droplet of Spirit|
+142|Droplet|Droplet of Magic|
+143|Healing Item|Thelas Balm x2|`)},
+ {l:"Field items",h:T("Type|Item Name|Location",`Sepith|Sepith Mass x150|<a class='pic' href='https://cdn.staticneo.com/ew/f/f8/LimestoneCaveFieldItemSCR.jpg' target='_blank' rel='noopener'>End of northeastern branch.</a>`)},
+ {l:"Enemies",h:T("Name|Lv.|Weak Ele.|Item Drop 1|Item Drop 2",`Little Pengus|Lv. 44|Earth Water Fire Wind 140|Monster Seed (24%)|Shrimp (24%)
+Red Pengu|Lv. 45|Water 250|Monster Tender (27%)|Red Fly (27%)
+Blue Pengu|Lv. 45|Earth 250|Monster Bird Egg (27%)|Marine Worm (27%)
+Yellow Pengu|Lv. 45|Wind 250|Monster Bird Egg (27%)|Girderfish (27%)
+Pink Pengu|Lv. 45|Water Wind 140|Monster Tender (27%)|Salmon Roe (27%)
+Green Pengu|Lv. 45|Fire 250|Monster Fish Meat (27%)|Plump Fish Meat (27%)
+White Pengu|Lv. 45|Earth Fire 140|Monster Roe (27%)|U-Material (18%)
+Divine Pengu|Lv. 46|Water 130|Droplet of Magic (100%)|`)},
+ {l:"Fishing spots (hidden by default in the guide)",h:`<p><b>Entrance</b></p><div class="pair">${I('8/8e/LimestoneCaveFishingSpot1MapSCR.jpg','Map')}${I('2/2c/LimestoneCaveFishingSpot1SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Valleria Bass|C|B|
+Rainbow Trout|C||
+Carp|C|B|
+Rockeater|C|B|
+Snakehead|C||`)+`<p><b>Depths</b> (after the quest)</p><div class="pair">${I('1/12/LimestoneCaveFishingSpot2MapSCR.jpg','Map')}${I('0/0b/LimestoneCaveFishingSpot2SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Valleria Bass|C||
+Rainbow Trout|C|B|
+Carp|C|B|
+Rockeater|C|B|
+Snakehead|C||`)}]},
+{a:"Kaldia Limestone Cave",t:"Find Jimmy (boss fight)",k:"opt",
+ b:`<p>In the northwestern depths there's a healing station. <b>Equip Seal and Confuse protection</b>, then approach Jimmy to start the fight.</p><p>Afterwards you return to the Bracer Guild automatically and Jimmy gives you a <b>Haze</b> quartz. Report to Kilika to reach <b>125 BP</b>. ${I('3/33/ZeissEvaluationSCR.jpg','Zeiss evaluation')}</p>`,
+ info:[{l:"Boss info: Guest Gone Missing",h:BOSS([["Divine Pengu","81868","492","331","443","295","66","100 130 100 Absorb 50%","Droplet of Magic (100%)"]])+`<p><b>Protect Jimmy: if he's knocked out, it's game over.</b> A few regular Pengus join the fight. Their chip damage adds up fast and Jimmy is fragile, so buff up, shield him and clear them quickly.</p><p>Its moves: <b>Swordfish Darts</b> (DEF/ADF Down, Deathblow), <b>Swordfish Storm</b> (DEF/ADF Down, Confuse, AT Delay) and <b>Catfish Shock</b> (Seal, AT Delay). <b>Snacktime</b> heals it and gives it Debuff Immunity for a turn. It casts Silver Thorn on a zero-cast turn.</p><p>Below 65% HP it can Rage Boost, ending with the S-Break <b>Final Halo</b>, a line attack for 6,000+ on Nightmare. Zin can draw it with Taunt (Hate Up on himself). Below half HP it uses <b>Samba de Pengu</b>: a 200% Confuse chance (you need Debuff Immunity or Lily Necklace+) plus a new wave of Pengus that <b>absorb all damage aimed at it</b>. AoE them down. It can Rage Boost again after this, so burst it when stunned. It has <b>Endure</b> (survives one lethal hit), so keep an S-Break ready.</p>`}]},
+{a:"Zeiss",t:"Optional checklist before leaving Zeiss",k:"rec",
+ b:`<p>Tie up loose ends: any unfinished extermination quests, missing Combat Handbook entries (Shining Pom and Shining Pom+), and reporting to Karl for Firearm Field Test if you haven't yet.</p><p>Cook the new Chapter 2 recipes. Missing ingredients are at ${PA('8/85/BellStationSCR.jpg','Bell Station')}.</p><p>Fishing: if you've kept up, your notebook should be at <b>20</b>, and <b>7</b> at Rank A.</p>`,
+ subs:["Customized dish: White Chiffon Cake (Kloe makes Fruit Kingdom)","Customized dish: Omelet Pilaf (Tita makes Passionate Egg Roll)","Report to Karl (Firearm Field Test), if still open"],
+ info:[{l:"Collectibles: customized dishes (missable)",h:T("Type|Item Name|Location",`Customized Dish (4)|White Chiffon Cake|Have Kloe make Fruit Kingdom.
+Customized Dish (5)|Omelet Pilaf|Have Tita make Passionate Egg Roll.`)},
+ {l:"Recipes: dish outcomes",h:T("Standard Dish|Peculiar Dish|Customized Dish",`Magma Wings|Proud Chicken|N/A
+Acerbic Tomato Sandwich|Bitter Bombast Sandwich|N/A
+Mysterious Paste|Undefined Liquid|N/A
+Continental Eggs|Continental Yolks|N/A
+Passionate Egg Roll|Naive Omelet Roll|Omelet Pilaf
+Fruit Kingdom|Fruit Free-For-All|White Chiffon Cake
+Top-Rated Shake|Wobbly Milk Pudding|N/A
+Golden Risotto|Refined Risotto|N/A
+Septium Jelly Beans|Mystic Prism Drops|N/A`)},
+ {l:"Fishing spots: best place for each Zeiss fish",h:T("Fish Name|Max Rank|Location",`Crab|A|<a class='pic' href='https://cdn.staticneo.com/ew/e/e2/TrattPlainFishingSpot3MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Northeast Pond</a>, <a class='pic' href='https://cdn.staticneo.com/ew/1/13/TrattPlainFishingSpot4MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - East Pond</a>
+Gold Angelfish|A|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>
+Kasagin|A|<a class='pic' href='https://cdn.staticneo.com/ew/4/48/TrattPlainFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - South Pond</a>, <a class='pic' href='https://cdn.staticneo.com/ew/6/6a/LeistonFortressFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Leiston Fortress - Outside</a>
+Yamany|A|<a class='pic' href='https://cdn.staticneo.com/ew/d/d4/KaldiaTunnelFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Kaldia Tunnel - Bridge at Midpoint</a>
+Tiger Rockfish|B|<a class='pic' href='https://cdn.staticneo.com/ew/d/d4/KaldiaTunnelFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Kaldia Tunnel - Bridge at Midpoint</a>, <a class='pic' href='https://cdn.staticneo.com/ew/c/ce/SoldatArmyRoadFishingSpotMapSCR.jpg' target='_blank' rel='noopener'>Soldat Army Road - Water Cave</a>
+Liberl Carp|C|Tratt Plains Rd ponds, <a class='pic' href='https://cdn.staticneo.com/ew/c/ce/SoldatArmyRoadFishingSpotMapSCR.jpg' target='_blank' rel='noopener'>Soldat Army Road - Water Cave</a>
+Kasago|A|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>
+Great Blackfish|A|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>
+Valleria Bass|B|<a class='pic' href='https://cdn.staticneo.com/ew/8/8e/LimestoneCaveFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Kaldia Limestone Cave - Entrance</a>
+Rainbow Trout|B|<a class='pic' href='https://cdn.staticneo.com/ew/1/12/LimestoneCaveFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Kaldia Limestone Cave - Depths</a>
+Sea Bass|A|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>
+Carp|B|<a class='pic' href='https://cdn.staticneo.com/ew/1/1b/ElmoVillageFishingSpotMapSCR.jpg' target='_blank' rel='noopener'>Maple Leaf Inn - Courtyard</a>
+Rockeater|B|<a class='pic' href='https://cdn.staticneo.com/ew/8/8e/LimestoneCaveFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Kaldia Limestone Cave - Entrance</a>, <a class='pic' href='https://cdn.staticneo.com/ew/6/6a/LeistonFortressFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Leiston Fortress - Outside</a>
+Trout|B|<a class='pic' href='https://cdn.staticneo.com/ew/6/6a/LeistonFortressFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Leiston Fortress - Outside</a>
+Salmon|B|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>, <a class='pic' href='https://cdn.staticneo.com/ew/6/6a/LeistonFortressFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Leiston Fortress - Outside</a>
+Claudine|B|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>
+Eel|C|<a class='pic' href='https://cdn.staticneo.com/ew/1/1b/ElmoVillageFishingSpotMapSCR.jpg' target='_blank' rel='noopener'>Maple Leaf Inn - Courtyard</a>
+Octopus|B|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>
+Snakehead|C|<a class='pic' href='https://cdn.staticneo.com/ew/8/8e/LimestoneCaveFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Kaldia Limestone Cave - Entrance</a>, <a class='pic' href='https://cdn.staticneo.com/ew/e/e2/TrattPlainFishingSpot3MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Northeast Pond</a>
+Mahi-Mahi|B|<a class='pic' href='https://cdn.staticneo.com/ew/6/61/TrattPlainFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Tratt Plains Rd - Southwest Corner</a>`)}]},
+{a:"Airliner Cecilia",t:"Board the airliner",k:"story",
+ b:`<p>When you're ready, talk to ${PA('c/c8/GerardLocationSCR.jpg','Gerard')} by the landing port. On board, talk to your companions. Where they stand depends on whether you have Scherazard or Agate. Then return to your ${PA('e/ef/SeatAirshipCh3LocationSCR.jpg','seat')} in front of Zin. You arrive in <b>Grancel</b>.</p>`,
+ info:[{l:"Who to talk to (Scherazard)",h:`<ul class="plain"><li>${PA('3/3f/TitaandKloeChapter3SCR.jpg','Kloe and Tita')}: outside. Talk to ${PA('8/8b/Chapter3TitaSubEventScheraSCR.jpg','Tita')} again for a sub event.</li><li>${PA('3/37/ScheraandOliverChapter3SCR.jpg','Scherazard and Olivier')}: middle room</li><li>${PA('9/9f/ZinAirshipCh3LocationSCRR.jpg','Zin')} (twice): passenger room, top floor</li></ul>`},
+ {l:"Who to talk to (Agate)",h:`<ul class="plain"><li>${PA('6/60/AgateTitaAirshipCh3LocationSCR.jpg','Agate and Tita')}: passenger room, middle floor. Talk to ${PA('5/5c/TitaAirshipCh3SubEventSCR.jpg','Tita')} again for a sub event.</li><li>${PA('9/9f/ZinAirshipCh3LocationSCRR.jpg','Zin')} (twice): passenger room, top floor</li><li>${PA('1/19/OlivierKloeAirshipCh3LocationSCR.jpg','Olivier and Kloe')}: outside</li></ul>`}]},
+{a:"Airliner Cecilia",t:"Checkpoint: arriving in Grancel",k:"rec",
+ b:H('Progression Tracker')+T("Category|Count",`Bracer Rank|125 BP (Rank E+)
+Quest Completed|28
+Enemies|112
+Recipes|22
+Customized Dish|4
+Peculiar Dishes|22
+Fish|20
+Books Found|6
+Treasures Found|143`)},
+{a:"Grancel",t:"Explore Grancel (missables)",k:"story",m:[I('f/ff/GrancelMapFCR.png','Grancel shops map'),I('a/ac/GrancelFieldItemsMapSCR.png','Grancel field items map')],
+ b:`<p>When you regain control, check the bulletin board for two extermination quests. Then explore the capital and buy what's new:</p><ul class="plain"><li><b>Weis Arms &amp; Guards</b> (equipment) and <b>Wingard's Orbal Factory</b> (orbments), both in the South Block.</li><li>${PA('4/4c/GrancelDeptStoreGeneralGoodsSCR.jpg','Edel Department Store')} in the East Block, for the newest Liberl News and ingredients.</li><li>Anton and Ricky are back south of the Department Store.</li><li>The port area west of the West Block is now open, with a fishing spot and three field items.</li></ul>`,
+ subs:["Liberl News Issue 4 (Dept. Store - General Goods)","Recipes: Sweet Crepe and Mystery Crepe (Nonna's Crepe Shop)","Recipe: Agile Popcorn (Gaspard's Popcorn Shop)","Recipes: Homemade Faux Pie and Refined Carapace (Sunnybell Inn)","Recipes: Sunshine Ice Cream and Moonlight Ice Cream (Sorbet's Ice Cream Shop)","Recipes: Sandman's Demise and Curry of Dreams (Baral Coffee House)","Deer Medal (Beast Medal 3, Dept. Store - Accessory Shop)","Field: EP Cut 2","Field: Droplet of Spirit","Field: Droplet of Life","Field: Droplet of Strength","Field: Cast 2"],
+ info:[{l:"Collectibles (missable)",h:T("Type|Item Name|Location",`Fishing Rod (4)|Bamboo Fishing Rod|<a class='pic' href='https://cdn.staticneo.com/ew/f/f6/BambooFishingRodGetSCR.jpg' target='_blank' rel='noopener'>Talk to Noche in Helmut's Home in North Block.</a>
+Liberl News (4)|Liberl News Issue 4|<a class='pic' href='https://cdn.staticneo.com/ew/4/4c/GrancelDeptStoreGeneralGoodsSCR.jpg' target='_blank' rel='noopener'>Purchase from Dept. Store - General Goods in E. Block.</a>
+Recipe (23)|Sweet Crepe|<a class='pic' href='https://cdn.staticneo.com/ew/f/f4/NonnaCrepeShopSCR.jpg' target='_blank' rel='noopener'>Purchase from Nonna's Crepe Shop in South Block.</a>
+Recipe (24)|Mystery Crepe|<a class='pic' href='https://cdn.staticneo.com/ew/f/f4/NonnaCrepeShopSCR.jpg' target='_blank' rel='noopener'>Purchase from Nonna's Crepe Shop in South Block.</a>
+Recipe (25)|Agile Popcorn|<a class='pic' href='https://cdn.staticneo.com/ew/d/d8/GaspardPopcornShopSCR.jpg' target='_blank' rel='noopener'>Purchase from Gaspard's Popcorn Shop in South Block.</a>
+Recipe (26)|Homemade Faux Pie|<a class='pic' href='https://cdn.staticneo.com/ew/f/f0/SunnyBellInnSCR.jpg' target='_blank' rel='noopener'>Purchase from Sunnybell Inn in South Block.</a>
+Recipe (27)|Refined Carapace|<a class='pic' href='https://cdn.staticneo.com/ew/f/f0/SunnyBellInnSCR.jpg' target='_blank' rel='noopener'>Purchase from Sunnybell Inn in South Block.</a>
+Recipe (28)|Sunshine Ice Cream|<a class='pic' href='https://cdn.staticneo.com/ew/3/31/SorbetIceCreamShopSCR.jpg' target='_blank' rel='noopener'>Purchase from Sorbet's Ice Cream Shop in East Block.</a>
+Recipe (29)|Moonlight Ice Cream|<a class='pic' href='https://cdn.staticneo.com/ew/3/31/SorbetIceCreamShopSCR.jpg' target='_blank' rel='noopener'>Purchase from Sorbet's Ice Cream Shop in East Block.</a>
+Recipe (30)|Sandman's Demise|<a class='pic' href='https://cdn.staticneo.com/ew/f/f4/BaralCoffeeHouseSCR.jpg' target='_blank' rel='noopener'>Purchase from Baral Coffee House in West Block.</a>
+Recipe (31)|Curry of Dreams|<a class='pic' href='https://cdn.staticneo.com/ew/f/f4/BaralCoffeeHouseSCR.jpg' target='_blank' rel='noopener'>Purchase from Baral Coffee House in West Block.</a>
+Beast Medal (3)|Deer Medal|<a class='pic' href='https://cdn.staticneo.com/ew/2/22/GrancelDeptStoreAccSCR.jpg' target='_blank' rel='noopener'>Purchase from Dept. Store - Accessory Shop in E. Block.</a>
+Costume|Black Cat Ears|<a class='pic' href='https://cdn.staticneo.com/ew/2/22/GrancelDeptStoreAccSCR.jpg' target='_blank' rel='noopener'>Purchase from Dept. Store - Accessory Shop in E. Block.</a>
+Costume|Black Cat Tail|<a class='pic' href='https://cdn.staticneo.com/ew/2/22/GrancelDeptStoreAccSCR.jpg' target='_blank' rel='noopener'>Purchase from Dept. Store - Accessory Shop in E. Block.</a>
+Orbment Cover|Shining Pom Cover|<a class='pic' href='https://cdn.staticneo.com/ew/2/22/GrancelDeptStoreAccSCR.jpg' target='_blank' rel='noopener'>Purchase from Dept. Store - Accessory Shop in E. Block.</a>`)},
+ {l:"Field items in Grancel",h:T("Type|Item Name|Location",`Quartz|EP Cut 2|<a class='pic' href='https://cdn.staticneo.com/ew/f/f5/GrancelFieldItem2SCR.jpg' target='_blank' rel='noopener'>Beside the bench opposite the History Museum in East Block.</a>
+Droplet|Droplet of Spirit|<a class='pic' href='https://cdn.staticneo.com/ew/0/02/GrancelFieldItem3SCR.jpg' target='_blank' rel='noopener'>End of the alley beside the Liberl News in West Block.</a>
+Droplet|Droplet of Life|<a class='pic' href='https://cdn.staticneo.com/ew/f/fe/GrancelFieldItem4SCR.jpg' target='_blank' rel='noopener'>Behind the Port Warehouse building in the Port District.</a>
+Droplet|Droplet of Strength|<a class='pic' href='https://cdn.staticneo.com/ew/e/e5/GrancelFieldItem5SCR.jpg' target='_blank' rel='noopener'>End of a narrow path around a building in the Port District.</a>
+Quartz|Cast 2|<a class='pic' href='https://cdn.staticneo.com/ew/1/19/GrancelFieldItem6SCR.jpg' target='_blank' rel='noopener'>Atop the crow's nest on the ship in the Port District's north.</a>`)},
+ {l:"Quest card: new quests",h:T("Quest Name|Location|Term",`Erbe Scenic Route Monster|Bracer Guild|Long
+Sewer Monster|Bracer Guild|Long`)},
+ {l:"Fishing spots (hidden by default in the guide)",h:`<p><b>Grancel Port - Ship's Stern</b></p><div class="pair">${I('8/81/GrancelFishingSpot1MapSCR.jpg','Map')}${I('f/f3/GrancelFishingSpot1SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Crab|C|B|
+Valleria Bass|C|B|
+Rainbow Trout|C|B|
+Salmon|C|B|A
+Snakehead|C|B|`)+`<p><b>Grancel - North Block</b></p><div class="pair">${I('d/d6/GrancelFishingSpot2MapSCR.jpg','Map')}${I('9/99/GrancelFishingSpot2SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Crab|C|B|
+Kasagin|C|B|
+Liberl Carp|C|B|
+Valleria Bass|C|B|
+Rainbow Trout|C|B|
+Trout|C|B|
+Salmon|C|B|
+Eel|C|B|`)}]},
+{a:"Grancel",t:"Bamboo Fishing Rod (missable)",k:"sub",
+ b:`<p>Helmut's Home in the North Block has a sub event marker. Go in and talk to Noche upstairs for the <b>${PA('f/f6/BambooFishingRodGetSCR.jpg','Bamboo Fishing Rod')}</b>. ${I('f/f6/BambooFishingRodGetSCR.jpg','Bamboo Fishing Rod')}</p>`,
+ subs:["Bamboo Fishing Rod (Fishing Rod 4)"]},
+{a:"Grancel Sewers - W. Block",t:"West Block sewers",k:"opt",m:[I('0/0a/WBlockSewersMapSCR.png','W. Block sewers map')],
+ b:`<p>The sewers are in Grancel's West District. They're straightforward: a fishing spot right at the start and the quest monster at the end. You'll see two chests you can't reach yet. You'll get to the other side later, as in the first game.</p><p><b>Monster chest</b> in the southeast corner (${PA('6/64/Treasure148SCR.jpg','Silver Gauntlets')}): a group of Silver Creepy Sheep that keep casting Reflect on each other. Bring <b>Anti-Sept</b> or, ideally, <b>Anti-Sept All</b> to strip it.</p><p>Before the quest monster, <b>equip Stat Down and Delay protection</b>.</p>`,
+ subs:["Chests 144–149","Monster chest: Silver Gauntlets (Silver Creepy Sheep x4)"],
+ info:[{l:"Treasure chests (144–149)",h:T("#|Type|Item Name|Notes",`144|Fishing Bait|Dumpling x5, Pond Snail x5, Frog x5|
+145|Quartz|Deathblow|
+146|Droplet|Droplet of Strength|
+147|Armor|Edel Armor|
+148|Gauntlet|Silver Gauntlets|<b>Battle</b>: Silver Creepy Sheep x4
+149|Droplet|Droplet of Defense|`)},
+ {l:"Enemies",h:T("Name|Lv.|Weak Ele.|Item Drop 1|Item Drop 2",`Shining Pom|Lv. 48|None|T-Anklet (15%)|Crescent Charm (15%)
+Great Moth|Lv. 48|Fire 150|Monster Powder (18%)|
+Mad Snail|Lv. 48|Earth 150|Monster Roe (21%)|Salmon Roe (21%)
+Dark Creepy Sheep|Lv. 49|Wind 180|Monster Tail (30%)|U-Material (30%)
+Silver Creepy Sheep|Lv. 49|Earth 200|Monster Tail (50%)|U-Material (50%)
+Mad Tree|Lv. 49|Fire 160|Monster Seed (45%)|U-Material (45%)
+Giant Tree|Lv. 50|Fire 200|Droplet of Magic (100%)|`)},
+ {l:"Fishing spot (hidden by default in the guide)",h:`<p><b>Sewers entrance</b></p><div class="pair">${I('f/fe/GrancelSewersFishingSpot1MapSCR.jpg','Map')}${I('a/a7/GrancelSewersFishingSpot1SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Crab|C|B|
+Kasagin|C|B|A
+Yamany|C|B|
+Liberl Carp|C|B|
+Rockeater|C|B|
+Eel|C|B|`)}]},
+{a:"Grancel Sewers - W. Block",t:"Sewer Monster",k:"opt",
+ b:`<p>At the end of the West Block sewers. Afterwards, leave Grancel by the south exit to <b>Kirsche Avenue</b>.</p><div class="pair">${I('e/ea/SewerMonsterMapSCR.jpg','Map location')}${I('b/b9/SewerMonsterLocationSCR.jpg','Monster location')}</div>`,
+ info:[{l:"Quest card",h:QUEST('Bracer Guild','2500 Mira','4 BP','Long','29','8/89/SewerMonsterQuestSCR.jpg')},
+ {l:"Boss info: Sewer Monster",h:BOSS([["Giant Tree","74485","768","352","506","313","84","Absorb 100% 100 200 100","Droplet of Magic (100%)"],["Mad Tree x3","40576","541","341","441","303","48","100 100 160 100","Monster Seed (45%), U-Material (45%)"]])+`<p>This one wrecks unprepared parties. Like the Chapter 2 Mantraps, they cripple your stats and delay you endlessly with <b>Mud Splash</b>. Their normal attacks also heal them based on damage dealt, and the Giant Tree heals for <b>10x</b> the damage it deals. Shields (Earth Guard, Earth Wall, Kloe's Lichtkreis) are strongly recommended, and Debuff Immunity helps as usual.</p><p>Once you're set up, kill the Mad Trees first with Fire arts and ailments. They're vulnerable to Deathblow, so the <b>Deathblow</b> quartz from this dungeon helps. When only the Giant Tree is left, keep shielding and be ready for its Rage Boost at half HP.</p>`}]},
+{a:"Kirsche Avenue",t:"Kirsche Avenue and its water cave",k:"opt",m:[I('0/0c/KirscheAvenueMapSCR.png','Kirsche Avenue map')],
+ b:`<p>Two sections; going farther south eventually reaches Erbe Scenic Route. Start with the <b>west path</b>: one chest, and it leads to the other side of Sanktheim Gate. The <b>east path</b> has more chests, and its eastern exit goes to Gurune Gate.</p><p>Near the exit to Erbe Scenic Route there's a ${PA('6/65/GrancelFieldItem9SCR.jpg','field item')} by a wall. That wall breaks open into a <b>water cave</b>, good for grinding Grancel monsters. Breaking pots can also turn up Shining Pom+ (not in the enemy list), though a later area has guaranteed spawns.</p>`,
+ subs:["Chests 150–153","Field: EP 2","Field: U-Material","Field: Droplet of Defense","Field: Droplet of Magic","Field: Zeram Powder"],
+ info:[{l:"Treasure chests (150–153)",h:T("#|Type|Item Name|Notes",`150|Droplet|Droplet of Spirit|
+151|Sepith|All Sepith x250|
+152|Quartz|Silver Guard|
+153|Other|U-Material x10|`)},
+ {l:"Field items",h:T("Type|Item Name|Location",`Quartz|EP 2|<a class='pic' href='https://cdn.staticneo.com/ew/e/e5/GrancelFieldItem7SCR.jpg' target='_blank' rel='noopener'>Southwest of the intersection with Sanktheim Gate.</a>
+Other|U-Material|<a class='pic' href='https://cdn.staticneo.com/ew/e/ef/GrancelFieldItem8SCR.jpg' target='_blank' rel='noopener'>Beside a tree to the east of the Sepith chest.</a>
+Droplet|Droplet of Defense|<a class='pic' href='https://cdn.staticneo.com/ew/6/65/GrancelFieldItem9SCR.jpg' target='_blank' rel='noopener'>In front of the water cave entrance.</a>
+Droplet|Droplet of Magic|<a class='pic' href='https://cdn.staticneo.com/ew/e/ef/GrancelFieldItem10SCR.jpg' target='_blank' rel='noopener'>To the right of Gurune Gate.</a>
+Potion|Zeram Powder|<a class='pic' href='https://cdn.staticneo.com/ew/a/a7/KirscheWaterCaveFieldItemSCR.jpg' target='_blank' rel='noopener'>Inside the water cave to the left.</a>`)},
+ {l:"Enemies",h:T("Name|Lv.|Weak Ele.|Item Drop 1|Item Drop 2",`Swamp Chupacabra|Lv. 46|Wind 150|Monster Gelatin (15%)|Red Fly (15%)
+Hill Bee|Lv. 46|Wind 150|Monster Powder (18%)|Dumpling (18%)
+Primera|Lv. 46|Earth 150|Monster Bird Egg (21%)|Frog (21%)
+Hell Mars|Lv. 47|Earth 250|Monster Tender (24%)|Larva (24%)
+War Bat|Lv. 47|Water 180|Monster Fang (27%)|Monster Meat (27%)
+Flame Plant|Lv. 47|Water 250|Monster Seed (30%)|U-Material (30%)
+Scissorhands|Lv. 48|Wind 180|Monster Bone (24%)|Earthworm (24%)`)},
+ {l:"Fishing spot (hidden by default in the guide)",h:`<p><b>Kirsche Avenue - Water Cave</b></p><div class="pair">${I('a/a9/GrancelCaveFishingSpotLocationSCR.jpg','Map')}${I('a/af/GrancelCaveFishingSpotSCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Yamany|C|B|
+Liberl Carp|C||
+Valleria Bass|C|B|
+Rainbow Trout|C|B|
+Trout|C||
+Salmon|C||
+Eel|C||
+Snakehead|C||`)}]},
+{a:"Gurune Gate",t:"Gurune Gate (missable)",k:"opt",
+ b:`<p>Not much here, but buy the <b>Dual-Layer Tempura</b> at the ${PA('4/48/GuruneGateCafeteriaSCR.jpg','Cafeteria')}.</p>`,
+ subs:["Recipe: Dual-Layer Tempura (Cafeteria)","Field: "+PA('7/76/GrancelFieldItem11SCR.jpg','Sepith Mass x500')+" (end of the southern wall)"],
+ info:[{l:"Collectibles (missable)",h:T("Type|Item Name|Location",`Recipe (32)|Dual-Layer Tempura|<a class='pic' href='https://cdn.staticneo.com/ew/4/48/GuruneGateCafeteriaSCR.jpg' target='_blank' rel='noopener'>Purchase from Gurune Gate - Cafeteria.</a>`)}]},
+{a:"Erbe Scenic Route",t:"Erbe Scenic Route",k:"opt",m:[I('d/da/ErbeScenicRouteMapV2SCR.png','Erbe Scenic Route map')],
+ b:`<p>Split into two sections depending on where you came in; the chest list runs west to east. Side paths lead to the <b>Elemental Monuments</b>. At the <b>Water Monument</b>, a hidden cave sits behind the bushes. It isn't on the map, but it has four field items and is a Sepith-type cave you can farm.</p><p><b>Monster chest</b> near the Earth Monument at the southwest end (${PA('d/d2/Treasure157SCR.jpg','Trickster')} Orbal Gun): a <b>Dangle Bone</b> (a beefier Bone Fish) and friends. They have lots of HP, cast Reflect and seem slow and harmless with poor arts defense, but near death they Rage and spam <b>Dive</b>, which hits hard and can Deathblow. That can end the run fast, so burst them down first. The boss also summons more Bone Fish when close to dying.</p><p>New this time: ${PA('c/c1/GrancelFishingSpot3MapSCR.jpg','Romal Pond')} at the east end has a fishing spot with some Rank A catches, mostly smaller fish.</p><p>The ${PA('4/45/ErbeScenicRouteMonsterLocationSCR.jpg','quest monster')} blocks the middle intersection. You must beat it to reach <b>Erbe Royal Villa</b>, where the story is headed.</p>`,
+ subs:["Chests 154–159","Monster chest: Trickster (Dangle Bone, Bone Fish x2)","Field: Wind Sepith x80","Field: U-Material","Field: Earth Sepith x80","Field: Fire Sepith x80","Field: Water Sepith x80","Field: Droplet of Life","Field: Sepith Mass x150","Field: Time Sepith x160","Field: Mirage Sepith x160","Field: Space Sepith x160"],
+ info:[{l:"Treasure chests (154–159)",h:T("#|Type|Item Name|Notes",`154|Armor|Holy Cloth|
+155|Droplet|Droplet of Magic|
+156|Healing Item|Athelas Balm|<b>New Game+</b>: Athelas Balm EX
+157|Orbal Gun|Trickster|<b>Battle</b>: Dangle Bone, Bone Fish x2
+158|Healing Item|Zeram Powder|
+159|Quartz|Mute|`)},
+ {l:"Field items",h:T("Type|Item Name|Location",`Sepith|Wind Sepith x80|<a class='pic' href='https://cdn.staticneo.com/ew/1/1b/GrancelFieldItem12SCR.jpg' target='_blank' rel='noopener'>Easternmost monument, closest to eastern Kirsche Ave portal.</a>
+Other|U-Material|<a class='pic' href='https://cdn.staticneo.com/ew/f/fc/GrancelFieldItem13SCR.jpg' target='_blank' rel='noopener'>East path after the earth monument, behind the tree log.</a>
+Sepith|Earth Sepith x80|<a class='pic' href='https://cdn.staticneo.com/ew/4/42/GrancelFieldItem14SCR.jpg' target='_blank' rel='noopener'>Southernmost monument.</a>
+Sepith|Fire Sepith x80|<a class='pic' href='https://cdn.staticneo.com/ew/6/67/GrancelFieldItem15SCR.jpg' target='_blank' rel='noopener'>Westernmost monument.</a>
+Sepith|Water Sepith x80|<a class='pic' href='https://cdn.staticneo.com/ew/0/0e/GrancelFieldItem16SCR.jpg' target='_blank' rel='noopener'>Northernmost monument, next to the cave entrance.</a>
+Droplet|Droplet of Life|<a class='pic' href='https://cdn.staticneo.com/ew/c/c8/GrancelFieldItem17SCR.jpg' target='_blank' rel='noopener'>In front of the Erbe Royal Villa, to the left.</a>
+Sepith|Sepith Mass x150|<a class='pic' href='https://cdn.staticneo.com/ew/a/aa/ScenicRouteCaveFieldItem1SCR.jpg' target='_blank' rel='noopener'>Inside the cave.</a>
+Sepith|Time Sepith x160|<a class='pic' href='https://cdn.staticneo.com/ew/a/af/ScenicRouteCaveFieldItem2SCR.jpg' target='_blank' rel='noopener'>Inside the cave.</a>
+Sepith|Mirage Sepith x160|<a class='pic' href='https://cdn.staticneo.com/ew/3/30/ScenicRouteCaveFieldItem3SCR.jpg' target='_blank' rel='noopener'>Inside the cave.</a>
+Sepith|Space Sepith x160|<a class='pic' href='https://cdn.staticneo.com/ew/e/e2/ScenicRouteCaveFieldItem4SCR.jpg' target='_blank' rel='noopener'>Inside the cave.</a>`)},
+ {l:"Enemies",h:T("Name|Lv.|Weak Ele.|Item Drop 1|Item Drop 2",`Bone Fish|Lv. 48|Fire 130|Monster Horn (45%)|Monster Bone (45%)
+Dangle Bone|Lv. 49|Earth 130|U-Material (85%)|Action 3 (15%)
+Shining Pom|Lv. 48|None|T-Anklet (15%)|Crescent Charm (15%)
+Chronocider|Lv. 49|Water 180|Monster Horn (30%)|Monster Meat (30%)
+Rhinoking|Lv. 50|Earth 160|Droplet of Defense (100%)|`)},
+ {l:"Fishing spot (hidden by default in the guide)",h:`<p><b>Romal Pond</b></p><div class="pair">${I('c/c1/GrancelFishingSpot3MapSCR.jpg','Map')}${I('5/5b/GrancelFishingSpot3SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Crab|C|B|A
+Kasagin|C|B|
+Liberl Carp|C|B|
+Rainbow Trout|C|B|
+Carp|C|B|A
+Rockeater|C|B|
+Eel|C|B|A`)}]},
+{a:"Erbe Scenic Route",t:"Erbe Scenic Route Monster",k:"opt",
+ b:`<p>It blocks the middle intersection on the way to Erbe Royal Villa.</p><div class="pair">${I('f/f8/ErbeScenicRouteMonsterMapSCR.jpg','Map location')}${I('4/45/ErbeScenicRouteMonsterLocationSCR.jpg','Monster location')}</div><p>Report both quests at the Bracer Guild to reach <b>133 BP</b>. ${I('9/90/Chapter3GrancelResultsSCR.jpg','Grancel results')}</p>`,
+ info:[{l:"Quest card",h:QUEST('Bracer Guild','2500 Mira','4 BP','Long','30','1/17/ErbeScenicRouteMonsterQuestSCR.jpg')},
+ {l:"Boss info: Erbe Scenic Route Monster",h:BOSS([["Rhinoking","73852","716","846","460","250","84","160 100 100 130","Droplet of Defense (100%)"],["Chronocider x4","34659","678","672","436","149","53","140 180 100 100","Monster Horn (30%), Monster Meat (30%)"]])+`<p>Fairly simple: armoured rhinos trying to win on raw damage. <b>Wild Horn</b> can Impede and All Cancel, <b>Final Mountdown</b> causes AT Delay, and <b>Golden Armor</b> buffs their stats. At 75%, 50% and 25% HP the Rhinoking can use <b>Sweet Scent</b> (Sleep, SPD/MOV Down), and it Rage Boosts below half. Buff up with stats plus Foresight or Debuff Immunity, and burst them while stunned.</p>`}]},
+{a:"Erbe Scenic Route",t:"Checkpoint: on to Erbe Royal Villa",k:"rec",
+ b:`<p>When you're ready to continue the story, head to <b>Erbe Royal Villa</b> in the middle of Erbe Scenic Route.</p>`+H('Progression Tracker')+T("Category|Count",`Bracer Rank|133 BP (Rank E+)
+Quest Completed|30
+Enemies|130 (131 with Shining Pom+)
+Recipes|32
+Fish|20
+Books Found|7
+Treasures Found|159`)},
+{a:"Erbe Royal Villa",t:"Search for the lost child (bonus BP)",k:"story",m:[I('3/37/ErbeRoyalVillaImageSCR.png','Erbe Royal Villa')],
+ b:`<p>There's a fishing spot in the front courtyard where you can catch a <b>Pearlglass</b>. Go inside to meet Raymond, then out the side doors into the courtyard. Trigger these events while searching for the lost child:</p>`,
+ subs:["West Guest Room 1 (first room on the left): run into ||Duke Dunan||","Examine the "+PA('8/84/RoyalVillaCourtyardBenchSCR.jpg','benches')+" in the courtyard","Drawing Room (back left): examine the "+PA('c/c6/RoyalVillaDrawingRoomTableSCR.jpg','dining table')+" (Olivier has a crass remark if he's with you)","Great Hall (back): in the main room, examine the "+PA('f/fd/RoyalVillaGrandHallLecternSCR.jpg','back of the lectern'),"Gallery (back right): examine the "+PA('a/ae/RoyalVillaGalleryVaseSCR.jpg','red vase in the corner'),"Lounge (third room on the left): examine the "+PA('d/dc/RoyalVillaLoungeCounterSCR.jpg','counter next to Raymond')+" (+3 BP)"],
+ tips:["<b>Don't talk to Raymond.</b> Giving up the search costs you BP. Finding the girl without his help is worth <b>+3 BP</b>. You can go to the Lounge as soon as you've met ||Duke Dunan||.","Next you escort the child back to Grancel. <b>Avoid battles while she's with you.</b> Kirsche Avenue has an event; NPCs at Sanktheim Gate and Gurune Gate have new lines (some react to her). In Grancel, chat in the South Block if you like, then go to the Bracer Guild. Your party is then fixed as Estelle, Olivier, Kloe and Zin."],
+ info:[{l:"Fishing spot (hidden by default in the guide)",h:`<p><b>Erbe Royal Villa</b></p><div class="pair">${I('6/66/ErbeRoyalVillaFishingSpot1MapSCR.jpg','Map')}${I('b/b5/ErbeRoyalVillaFishingSpot1SCR.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Liberl Carp|C||
+Carp|C|B|
+Pearlglass|C||`)}]},
+{a:"Grancel",t:"Locked in Grancel: Exhibit Enigma",k:"opt",m:[I('4/40/GrancelImageFCR.png','Grancel')],
+ b:`<p>You're locked inside Grancel for this part. NPCs have new lines. The bulletin board has a quest you'll do alongside the story.</p><p>Fast travel to the History Museum (East Block) and talk to the ${PA('d/d7/MuseumDirectorLocationSCR.jpg','museum director')} on the 2nd floor. ||It's another Phantom Thief B challenge||: each card points to the next, and the last one ends the quest.</p><p>It ends in a boss fight: <b>equip Freeze protection</b>.</p>`,
+ info:[{l:"Quest card",h:QUEST('The History Museum','2500 Mira','4 BP','Short','31','5/59/ExhibitEnigmaQuestSCR.jpg')},
+ {s:1,l:"Show solution",h:`<ol><li>||${PA('6/6f/ExhibitEnigmaClue1SCR.jpg','General Morgan\'s House in the West Block (next to Grancel Cathedral): examine the grandfather clock upstairs.')}||</li><li>||${PA('0/08/ExhibitEnigmaClue2SCR.jpg','Examine the fountain in the South Block.')}||</li><li>||${PA('2/2f/ExhibitEnigmaClue3SCR.jpg','Calvard Embassy, room on the right: Volume 15 of The Doll Knight on the middle bookshelf.')}||</li><li>||The Grand Arena, which should be locked: ${PA('0/05/ExhibitEnigmaGrandArenaSCR.jpg','examine the entrance')} to find it open, go in, then ${PA('a/a7/ExhibitEnigmaClue4SCR.jpg','enter the arena through the southern waiting room')} for the boss.||</li></ol>`},
+ {l:"Boss info: Exhibit Enigma",h:BOSS([["Master Cryon","62071","614","387","599","344","88","160 100 130 100","Droplet of Spirit (100%)"],["Cryon Bit x2","25417","532","335","523","358","53","140 100 100 100","Monster Roe (100%)"],["Cryon Flake x6","24979","519","329","509","352","53","140 100 100 100","Monster Fish Meat (100%)"]])+`<p>Mostly Freeze attacks. The <b>Cryon Flakes</b> are the real danger: they walk up and self-destruct after a turn for about 3,500 on Nightmare. The Bits' normal attack and <b>Cryo Breath</b> both Freeze. The Master uses <b>Buccal Cone</b> (drains EP and CP), <b>Down Burst</b> (Freeze, All Stat Down, All Cancel) and <b>Cold Circle</b> (a freezing zone), and Rage Boosts below half.</p><p>Open by bursting down the Flakes and Bits: S-Breaks from Zin and Olivier plus a Burst should do it on most difficulties, with Estelle's as backup. Then go back to your usual buffing against the Master. Save Kloe's S-Break for emergencies.</p>`}]},
+{a:"Grancel",t:"Visit the embassies and the castle (missables)",k:"story",
+ b:`<p>The story sends you to three places: the Calvard Embassy, the Erebonian Embassy and Grancel Castle.</p>`,
+ subs:["<b>Calvard Embassy:</b> talk to "+PA('1/1b/PrivateTuckLocationSCR.jpg','Private Tuck')+" at the south end of the East Block. The right-hand room has the <b>Doll Knight</b> books ||and a clue for Exhibit Enigma||. Examine the back-room door to meet the ambassador","<b>Erebonian Embassy:</b> talk to "+PA('b/be/PrivateBerganLocationSCR.jpg','Private Bergan')+" on the other side of the East Block. The upstairs left room has the <b>Carnelia</b> books. Examine the back-room door to meet the ambassador","<b>Before leaving the Erebonian Embassy:</b> talk to Nathan in the library for "+PA('c/c7/GamblerJack4SCR.jpg','<b>Gambler Jack - Vol. 4</b>')+" (missable)",PA('4/49/GrancelCastleEntranceSCR.jpg','<b>Grancel Castle</b>')+" (through the North Block): talk to "+PA('1/13/SheaLocationSCR.jpg','Shea')+" in the Maid Quarters (door by the right staircase)","Upstairs, west hallway to the Library: "+PA('e/e9/LadyHildaLocationSCR.jpg','Lady Hilda'),"East hallway, stairs to the terrace, then up into the "+PA('8/81/RoyalKeepLocationSCR.jpg','Royal Keep'),"Princess' Room (on your right): examine the drawer for the "+PA('c/c2/KloeBedroomDrawerSCR.jpg','<b>Princess</b>')+" and "+PA('c/c2/KloeBedroomDrawerSCR.jpg','<b>Azure Knight</b>')+" costumes (missable)","Upstairs to the balcony behind the Queen's Room to meet Queen Alicia"],
+ tips:[`${I('c/c7/GamblerJack4SCR.jpg','Gambler Jack Vol. 4')}`,"Time moves on once you leave the last location, and NPCs get new lines. <b>⚠ This is your last chance to finish Exhibit Enigma.</b>"],
+ info:[{l:"Collectibles (missable)",h:T("Type|Item Name|Location",`Gambler Jack (4)|Gambler Jack - Vol. 4|<a class='pic' href='https://cdn.staticneo.com/ew/c/c7/GamblerJack4SCR.jpg' target='_blank' rel='noopener'>Talk to Nathan in the Erebonian Embassy after meeting the ambassador.</a>
+Costume|Kloe - Princess|<a class='pic' href='https://cdn.staticneo.com/ew/c/c2/KloeBedroomDrawerSCR.jpg' target='_blank' rel='noopener'>Examine the drawer inside Grancel Castle's Princess' Room.</a>
+Costume|Kloe - Azure Knight|<a class='pic' href='https://cdn.staticneo.com/ew/c/c2/KloeBedroomDrawerSCR.jpg' target='_blank' rel='noopener'>Examine the drawer inside Grancel Castle's Princess' Room.</a>`)}]},
+{a:"Grancel",t:"Liberl News, then the guild (bonus BP)",k:"story",
+ b:`<p>When you're ready, go to the Liberl News and talk to ${PA('a/a8/NialLiberlNewsLocationSCR.jpg','Nial')} on the top floor. Then go back to the Bracer Guild for an event. Pick the second choice, ||<b>“${PA('7/70/Ch3BPChoice1SCR.jpg',"That can't be right.")}”</b>||, for <b>+2 BP</b>.</p><p>When you regain control you're at Erbe Royal Villa. Go to the courtyard for an event, then out the front entrance for another. Finally, report to the Bracer Guild in Grancel. <b>Threatening Letters Investigation</b> turns in automatically, but <b>Lost Child at Erbe Royal Villa</b> doesn't, so the earlier bonus BP won't show yet. With every BP so far you should be at <b>140 BP</b>.</p>`,
+ info:[{s:1,l:"Boss info (story spoilers)",h:BOSS([["Special Ops Claw","22869","560","353","481","314","43","100 100 100 100",""],["Special Ops Claw","22392","535","371","504","329","47","100 100 100 100",""],["Special Ops Gun","21725","510","388","527","345","40","100 100 100 100",""]])+`<p>You control Anelace and the companion you didn't pick in Chapter 1. Easy even on Nightmare: the enemies are very vulnerable to Blind, Sleep, Confuse, Delay and Stat Down.</p>`}]},
+{a:"Grancel",t:"Regroup in Grancel (missables)",k:"story",m:[I('4/40/GrancelImageFCR.png','Grancel')],
+ b:`<p>Pick your fourth member (Kloe or Zin) and adjust equipment. The bulletin board has another quest.</p><p>While exploring, talk to Connor in Baral Coffee House (West Block) for ${PA('9/94/GamblerJack5SCR.jpg','<b>Gambler Jack - Vol. 5</b>')}. ${I('9/94/GamblerJack5SCR.jpg','Gambler Jack Vol. 5')}</p><p>The East and North Blocks of the sewers are now open for the quest. You can leave them until you have more freedom over your party.</p>`,
+ subs:["Liberl News Issue 5 (Dept. Store - General Goods)","Gambler Jack - Vol. 5 (Connor, Baral Coffee House)"],
+ info:[{l:"Collectibles (missable)",h:T("Type|Item Name|Location",`Liberl News (5)|Liberl News Issue 5|Purchase from Dept. Store - General Goods in E. Block.
+Gambler Jack (5)|Gambler Jack - Vol. 5|<a class='pic' href='https://cdn.staticneo.com/ew/9/94/GamblerJack5SCR.jpg' target='_blank' rel='noopener'>Talk to Connor in Baral Coffee House in West Block.</a>`)},
+ {l:"Quest card: new quest",h:T("Quest Name|Location|Term",`Sewer Monster 2|Bracer Guild|Medium`)}]},
+{a:"Grancel Sewers - E. Block",t:"East Block sewers (missable recipe)",k:"opt",m:[I('3/36/EBlockSewersMapSCRv2.png','E. Block sewers map')],
+ b:`<p>Much like the West Block. Two fishing spots: one near the entrance and one just before the North Block. Unlike 1st Chapter, the shortcut lever to the West Block doesn't work.</p><p><b>The way into the North Block is a breakable wall at the end.</b> The chest nearby holds the ${PA('f/f9/Treasure164SCR.jpg','Bone-In Meat')} dish (recipe).</p>`,
+ subs:["Chests 160–164","Bone-In Meat (recipe 33, chest 164)"],
+ info:[{l:"Collectibles (missable)",h:T("Type|Item Name|Location",`Recipe (33)|Bone-In Meat|<a class='pic' href='https://cdn.staticneo.com/ew/f/f9/Treasure164SCR.jpg' target='_blank' rel='noopener'>Treasure Chest in Grancel Sewers - N. Block.</a>`)},
+ {l:"Treasure chests (160–164)",h:T("#|Type|Item Name|Notes",`160|Quartz|Golden Guard|
+161|Healing Item|Athelas Balm|<b>New Game+</b>: Athelas Balm EX
+162|Shoes|Crystal Heels|
+163|Healing Item|Zeram Powder|
+164|Dish|Bone-In Meat|`)},
+ {l:"Enemies",h:T("Name|Lv.|Weak Ele.|Item Drop 1|Item Drop 2",`Boiled Egger-O|Lv. 49|None|Monster Shell (24%)|Pond Snail (24%)
+Crocoshark|Lv. 49|Fire 180|Monster Tail (30%)|Monster Fish Meat (30%)`)},
+ {l:"Fishing spots (hidden by default in the guide)",h:`<p><b>Entrance</b></p><div class="pair">${I('2/2d/SewerEblockFIshingSpot2Map.jpg','Map')}${I('e/ec/SewerEblockFIshingSpot2.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Crab|C|B|
+Kasagin|C|B|A
+Yamany|C|B|A
+Liberl Carp|C|B|
+Rockeater|C|B|
+Eel|C|B|`)+`<p><b>Near the North Block</b></p><div class="pair">${I('0/04/SewerEblockFIshingSpot1Map.jpg','Map')}${I('5/5e/SewerEblockFIshingSpot1.jpg','Spot')}</div>`+T("Fish|Rank C|Rank B|Rank A",`Yamany|C|B|A
+Tiger Rockfish|C|B|A
+Liberl Carp|C|B|
+Carp|C|B|A
+Eel|C|B|`)}]},
+{a:"Grancel Sewers - N. Block",t:"North Block sewers",k:"opt",m:[I('f/f3/GrancelNBlockMapSCR.png','N. Block sewers map')],
+ b:`<p>Near the end, a tunnel has a <b>sub event</b>: a fight with 5 Silver Creepy Sheep. They cause Sleep and Confuse and put Physical (red) and Magical (blue) Reflect on themselves. Strip it with <b>Anti-Sept All</b> or Tita's <b>Jamming Ray</b> before attacking.</p><p>Up the stairs are a Shining Pom+ spawn and a monster chest.</p>`,
+ subs:["Chests 165–168","Sub event: Silver Creepy Sheep x5","Monster chest: Proxy Puppet L (Zvryu Dryu x4)"],
+ info:[{l:"Treasure chests (165–168)",h:T("#|Type|Item Name|Notes",`165|Shoes|Edel Girders|
+166|Quartz|Confuse|
+167|Accessory|Proxy Puppet L|<b>Battle</b>: Zvryu Dryu x4
+168|Sepith|All Sepith x250|`)},
+ {l:"Enemies",h:T("Name|Lv.|Weak Ele.|Item Drop 1|Item Drop 2",`Shining Pom+|Lv. 48|None|T-Anklet (18%)|Crescent Charm (18%)
+Dinedile|Lv. 50|Earth 160|Monster Fish Meat (45%)|U-Material (45%)
+Gandor|Lv. 51|None|Droplet of Strength (100%)|
+Zvryu Dryu|Lv. 51|Wind 160|Monster Bone (45%)|Monster Meat (45%)`)},
+ {l:"Boss info: monster chest (hardest fight of the chapter)",h:`<p>Four Zvryu Dryu. Their <b>Mole Climb</b> does 5,000+ on Nightmare in a small area and also causes All Cancel, AT Delay and Deathblow.</p><ul class="plain"><li><b>Tank:</b> your strongest physical fighter (Agate if you have him, otherwise Zin), with <b>Yellow Sphere+</b>, <b>Victory Headband</b> and Attack, Strike, Defense, HP and Scent quartz.</li><li><b>Casters:</b> get <b>Sylpharion</b> and <b>Zodiac</b> on Estelle and Scherazard/Kloe. Aim for about 8,000 HP on everyone. With Agate and no Scherazard, getting both on Kloe is hard but possible.</li><li><b>Opening:</b> spread out, then Sylpharion and Zodiac on everyone. Stack STR/DEF buffs on the tank to 3 stacks, add Morale's CP regen, and S-Craft with the tank.</li><li><b>Brave Attacks: use Chain, not Burst</b>, and only with your tank. Chain gives 30 CP on top of the CP from hitting, and you can use it twice with a full 6 BP bar.</li><li>Keep S-Crafting with the tank until they're stunned, then burst them with your other S-Crafts. Done right, they never Rage Boost.</li></ul><p>Still too hard? Come back at the end of Chapter 3 with more options.</p><div class="pair">${I('e/e8/EstelleZvryuDryuOrbmentSetupSCR.jpg','Example: Estelle orbment')}${I('8/84/KloeZvryuDryuOrbmentSetupSCR.jpg','Example: Kloe orbment')}</div>`}]},
+{a:"Grancel Sewers - N. Block",t:"Sewer Monster 2",k:"opt",
+ b:`<div class="pair">${I('7/7e/SewerMonster2MapSCR.jpg','Map location')}${I('6/6d/SewerMonster2LocationSCR.jpg','Monster location')}</div>`,
+ info:[{l:"Quest card",h:QUEST('Bracer Guild','2500 Mira','4 BP','Medium','33','a/a8/SewerMonster2QuestSCR.jpg')},
+ {l:"Boss info: Sewer Monster 2",h:BOSS([["Gandor","93578","633","437","523","387","69","100 100 100 100","Droplet of Strength (100%)"]])+`<p>A machine with one real attack, <b>Graviton Bomb</b> (AT Delay, MOV Down). It can heal itself, call in Dark Creepy Sheep, Rage Boost at half HP and enter <b>Assault Mode</b> below half (a 99-turn self-buff). It sometimes Confuses itself. Easy next to the rest of these sewers. It's very weak to <b>Seal</b>, and Debuff Immunity plus stat buffs blunt its attack.</p>`}]},
+{a:"Grancel",t:"Track down Renne",k:"story",
+ b:`<p>To move the story on, follow a trail of clues to find Renne.</p><p><b>⚠ The story advances when you trigger the final scene with ||Olivier||. Make sure Estelle has full HP, EP and CP first.</b></p><p>Afterwards, head to <b>Gurune Gate</b> for an event.</p>`,
+ info:[{s:1,l:"Show solution",h:`<ol><li>||(Optional) Fast travel to the History Museum (East Block) for an event.||</li><li>||Fast travel to the Edel Department Store (East Block) for an event.||</li><li>||Go north into the History Museum for an event, go to the top floor, then back down for another.||</li><li>||South Block: in the Fisherman's Guild, examine the ${PA('8/88/HuntforRenneClue3SCR.jpg','fish print')} on your left.||</li><li>||West Block: talk to ${PA('8/83/HuntforRenneClue4SCR.jpg','Baral')} in Baral Coffee House.||</li><li>||Back in the East Block, talk to ${PA('f/ff/HuntforRenneClue5SCR.jpg','Sorbet')} at the ice cream stand.||</li><li>||Head north toward the landing port. <b>The next event advances the story and restricts your movement.</b> Afterwards, go to the airship boarding platform to find Olivier.||</li></ol>`}]},
+{a:"Grancel",t:"Checkpoint: heading to Gurune Gate",k:"rec",
+ b:H('Progression Tracker')+T("Category|Count",`Bracer Rank|144 BP (Rank E+)
+Quest Completed|33
+Enemies|142
+Recipes|33
+Fish|21
+Books Found|10
+Treasures Found|168`)},
+{a:"Gurune Gate",t:"Gurune Gate (bonus BP)",k:"story",
+ b:`<p>At Gurune Gate, go upstairs and out through the first gate, then walk to the end of the southern wall for an event. Pick the second choice, ||<b>“${PA('6/64/Ch3BPChoice2SCR.jpg',"We've been lured into a deadly trap")}”</b>||, for <b>+3 BP</b>.</p><p>Two Port Seekers ambush you afterwards. Both are vulnerable to Confuse, and Chaos Brand cripples them. After the fight, go back to Grancel and the Bracer Guild.</p>`},
+{a:"Grancel",t:"Prepare, then clear the port",k:"story",m:[I('4/40/GrancelImageFCR.png','Grancel')],
+ b:`<p>||The companion you didn't pick in Chapter 1|| joins after the events. The South Block shops are still open, so adjust their equipment and upgrade their last orbment slot. Then go to the port through the West Block.</p><p>Entering the port triggers an attack by 3 Attack Dovens, which are vulnerable to most ailments. Afterwards you can fight more Dovens on the field and grab three field items in the corner.</p><p>Inside the <b>Port Warehouse</b> you face two Special Ops Claws and a Special Ops Gun. All three can Rage Boost and hit hard, so try to stagger them. Fight the remaining Dovens to top up CP: they give good EXP and you can level up off them easily.</p><p><b>Last chance</b> to use the port fishing spot before leaving Grancel. It's the only place in Grancel for Rank A Salmon.</p>`,
+ subs:["Field: "+PA('7/71/GrancelPortFieldItem1SCR.jpg','Tearal Balm x5'),"Field: "+PA('4/40/GrancelPortFieldItem2SCR.jpg','EP Charge III x5'),"Field: "+PA('d/d6/GrancelPortFieldItem3SCR.jpg','Athelas Balm x5'),"Optional: Rank A Salmon at the port fishing spot"],
+ info:[{l:"Field items",h:T("Type|Item Name|Location",`Healing Item|Tearal Balm x5|<a class='pic' href='https://cdn.staticneo.com/ew/7/71/GrancelPortFieldItem1SCR.jpg' target='_blank' rel='noopener'>Southwest of the port area.</a>
+Healing Item|EP Charge III x5|<a class='pic' href='https://cdn.staticneo.com/ew/4/40/GrancelPortFieldItem2SCR.jpg' target='_blank' rel='noopener'>Southwest of the port area.</a>
+Healing Item|Athelas Balm x5|<a class='pic' href='https://cdn.staticneo.com/ew/d/d6/GrancelPortFieldItem3SCR.jpg' target='_blank' rel='noopener'>Southwest of the port area.</a>`)}]},
+{a:"Grancel",t:"The eastern warehouse (three boss fights)",k:"story",
+ b:`<p>When you're ready, approach the eastern warehouse for a series of battles. <b>Your HP, EP and CP don't refill between them</b>, so top everyone up before finishing each fight.</p>`,
+ info:[{s:1,l:"Boss info (story spoilers)",h:`<p><b>Fight 1 (warm-up)</b></p>`+BOSS([["Armored Special Ops","76565","624","537","561","287","57","100 100 100 100",""],["Special Ops Claw","51042","560","353","481","314","45","100 100 100 100",""],["Special Ops Claw","50156","535","371","504","329","49","100 100 100 100",""],["Special Ops Gun","48916","510","388","527","345","43","100 100 100 100",""]])+`<p>This one is meant to drain your resources. They inflict ailments and stat drops and Rage Boost below half. Have Kevin clear debuffs and give Debuff Immunity. With Scherazard, use her arts and refill EP with <b>Aerial Dance</b>. With Agate, spend CP freely and use <b>Wild Rage</b> to refill it. Top up before you finish the last soldier.</p><p><b>Fight 2</b></p>`+BOSS([["Orgueille","131113","663","374","595","333","55","100 100 100 100",""],["Orbal Cannon","65556","641","364","576","161","47","130 200 130 130",""]])+`<p>Julia Schwarz joins for the last two fights. She has great arts, <b>Attack Orders</b> (STR/ATS/ADF/SPD up) and <b>Mirageberg</b> (invulnerability and Debuff Immunity on herself). The Orbal Cannon's shots cause AT Delay. It self-buffs with Maximum Output and enters Hyper Boost below 55%. The Orgueille Impedes with <b>Full Speed Ahead</b>, Burns and All Cancels with <b>Hellfire</b>, and summons 3 <b>Photon Laws</b>, mines that self-destruct for 2,000–2,500 on Nightmare (keep your distance). Below 65% it uses <b>Thrilling Throttle</b> (its Rage Boost; Overheat if the fight drags). Buff up, then kill the Cannon with <b>Water arts</b> (hitting the Orgueille too). That makes the rest much easier. Dispel its Throttle buffs, then whittle it down. Top up before the finishing blow.</p><p><b>Fight 3</b></p>`+BOSS([["Kanone","87409","594","444","731","526","81","100 100 100 100",""],["Armored Special Ops","76565","624","537","561","287","57","100 100 100 100",""],["Special Ops Claw","51042","560","353","481","314","45","100 100 100 100",""],["Special Ops Gun","48916","510","388","527","345","43","100 100 100 100",""]])+`<p>She almost always opens by summoning 3 Photon Laws, so clear them before they get close. Then: <b>Drain Bullet</b> (absorbs EP and CP), <b>Queen Bee Shot</b> (Poison, Seal) and <b>Dancing Gunner</b> (All Stat Down). She Rage Boosts below half and has <b>Indomitable Will</b>. The hard part is how worn down your party is after two fights. Use your remaining arts, then switch to crafts, and refill Scherazard's EP with Aerial Dance. After Indomitable Will she Rage Boosts but has no S-Break, so one or two S-Breaks finish her.</p>`}]},
+{a:"Grancel",t:"Report in and the last Grancel quests",k:"story",m:[I('4/40/GrancelImageFCR.png','Grancel')],
+ b:`<p>Back at the Bracer Guild, the remaining story quests turn in automatically: <b>161 BP</b>, promotion to <b>Rank D</b>, and a <b>Thermal Cape</b>. ${I('5/59/GrancelEvaluation3SCR.jpg','Grancel evaluation')}</p><p>Pick your remaining two party members and check the bulletin board. ${PA('4/4c/GrancelDeptStoreGeneralGoodsSCR.jpg','Edel Department Store')} sells Gambler Jack Vols. 4 and 5 if you missed them.</p><p>Before leaving for Bose, do any monster chests you skipped (such as the one in the North Block sewers) and any unfinished extermination quests.</p>`,
+ subs:["Gambler Jack Vols. 4 and 5 (Edel Department Store), if missed","Sub event: bring Olivier and talk to Private Bergan (Erebonian Embassy)","Sub event: bring Zin and talk to Private Tuck (Calvard Embassy)"],
+ info:[{l:"Quest card: new quests",h:T("Quest Name|Location|Term",`Piscine Pilferer|<a class='pic' href='https://cdn.staticneo.com/ew/6/6a/HildaLocationSCR.jpg' target='_blank' rel='noopener'>Approach Hilda inside Grancel Castle.</a> (Requires Kloe in party)|Short
+Kirsche Avenue Monster|Bracer Guild|Short`)},
+ {s:1,l:"Trivia (spoiler)",h:`<p>While you were escorting Renne, you might have noticed she had no HP number above her bar and could take a surprising number of hits in battle. As you've now seen, there was a very good reason for that...</p>`}]},
+{a:"Grancel Castle",t:"Piscine Pilferer (remake-only)",k:"opt",
+ b:`<p><b>Put Kloe in your party</b>, talk to the guards in front of Grancel Castle, go in and approach ${PA('6/6a/HildaLocationSCR.jpg','Hilda')} in front of you.</p><p>After the events, prepare, then ${PA('9/92/PiscinePilfererPassageSCR.jpg','examine the wall in front of you')} to enter the North Sewers. <b>This locks you in the sewers until the quest is done.</b></p><p>Go downstairs and forward for an event: a fight with a <b>Whale Frog ♀</b>. Freeze works on it, and Kloe can apply it with Sturm. Then backtrack toward the East Sewers entrance, heal at the device, and enter the side room for the boss. You get a <b>Mercy</b> quartz afterwards and return to the castle automatically.</p>`,
+ info:[{l:"Quest card",h:QUEST(PA('6/6a/HildaLocationSCR.jpg','Hilda'),'3000 Mira','4 BP','Short','38')},
+ {l:"Boss info: Piscine Pilferer",h:BOSS([["King Pengu","107727","661","452","593","335","106","100 100 100 100","Droplet of Defense (100%)"],["Little Pengus","18938","495","343","446","305","73","140 140 140 140",""],["Yellow Pengu","26223","615","426","553","379","57","100 100 100 250",""],["Pink Pengu","26647","619","454","589","403","56","100 140 100 140",""]])+`<p>Like the Limestone Cave Pengus. <b>Confuse</b> is the big threat. The King uses <b>Off-Key Song</b> (AT Delay), <b>Thunder Breath</b> (Seal, Delay) and <b>Tuna Missile</b> (Delay), plus Blue Ascension on a zero-cast turn. Buff up and AoE the small Pengus. If they're all down, the King can spend a turn reviving them with <b>King's Thanks</b>, but only at 30% HP, so they're easy to burst again.</p><p>Below 55% HP it Rage Boosts and uses <b>King's Recital</b> (AT Delay, Confuse), and again below 35%. It has <b>Endure</b>, so plan for one extra hit when you burst it.</p>`}]},
+{a:"Kirsche Avenue",t:"Kirsche Avenue Monster",k:"opt",
+ b:`<p>Heal up and head to Kirsche Avenue.</p><div class="pair">${I('1/11/KirscheAvenueMonsterMapSCR.jpg','Map location')}${I('b/ba/KirscheAvenueMonsterLocationSCR.jpg','Monster location')}</div><p>This brings you to <b>169 BP</b>. ${I('d/df/Chapter3EvaluationSCR.jpg','Chapter 3 evaluation')}</p>`,
+ info:[{l:"Quest card",h:QUEST('Bracer Guild','3000 Mira','4 BP','Short','39','6/66/KirscheAvenueMonsterQuestSCR.jpg')},
+ {l:"Boss info: Kirsche Avenue Monster",h:BOSS([["Hurricane Velg","103238","715","489","643","435","99","200 100 100 Absorb 100%","Droplet of Life (100%)"]])+`<p>A bigger Flame Velg. Most of its attacks Seal (<b>Rolling Dive</b>, <b>Thunder Trap</b>), and the most dangerous is <b>Feather Shower</b> (All Stats Down, All Cancel). <b>Sylpharion</b> is your best tool: Debuff Immunity, and its Arts Reflect bounces Feather Shower. Then add Zodiac and Foresight.</p><p>It Rage Boosts below half, but try to skip that by stunning and bursting it first. One way: chain Clock Up EX on Agate, use <b>Wild Rage</b> after the stun, then spam his S-Break and Chain off cooldown, finishing with the others' S-Breaks and Chains.</p>`}]},
+{a:"Grancel",t:"Optional checklist before leaving Grancel",k:"rec",
+ b:`<p>Finish anything left in Grancel. With both Scherazard and Agate available, cook the Chapter 1 customised dish you couldn't make before. Finish the Combat Handbook (Shining Pom and Shining Pom+), and cook the 11 new recipes from this chapter. Missing ingredients are at Edel Department Store.</p><p>Fishing: only one new fish (at Erbe Royal Villa), but four new Rank A catches bring you to <b>11</b> at Rank A.</p>`,
+ subs:["Customized dish: Breeze Basil Pasta (Scherazard makes Sea Breeze Soup)","Customized dish: Thunderous Potato Soup (Agate makes Toasty Potato Wedges)","Customized dish: Red Wine Curry (Olivier makes Curry of Dreams)"],
+ info:[{l:"Collectibles: customized dishes (missable)",h:T("Type|Item Name|Location",`Customized Dish (2)|Breeze Basil Pasta|Have Scherazard make Sea Breeze Soup.
+Customized Dish (3)|Thunderous Potato Soup|Have Agate make Toasty Potato Wedges.
+Customized Dish (6)|Red Wine Curry|Have Olivier make Curry of Dreams.`)},
+ {l:"Recipes: dish outcomes",h:T("Standard Dish|Peculiar Dish|Customized Dish",`Homemade Faux Pie|Buckler Pie|N/A
+Sweet Crepe|Chilly Crepe|N/A
+Mystery Crepe|Spicy Crepe|N/A
+Sunshine Ice Cream|Solar Liquid|N/A
+Moonlight Ice Cream|Lunar Liquid|N/A
+Dual-Layer Tempura|Fortunate Tempura|N/A
+Refined Carapace|Strange Shell Soup|N/A
+Agile Popcorn|Hopcorn|N/A
+Sandman's Demise|Caffeinated Jelly|N/A
+Curry of Dreams|Obstinate Currry|Red Wine Curry
+Bone-In Meat|Bone-Ified Meat|N/A`)},
+ {l:"Fishing spots: best place for each Grancel fish",h:T("Fish Name|Max Rank|Location",`Crab|A|<a class='pic' href='https://cdn.staticneo.com/ew/c/c1/GrancelFishingSpot3MapSCR.jpg' target='_blank' rel='noopener'>Erbe Scenic Route - Romal Pond</a>
+Kasagin|A|Grancel Sewers (<a class='pic' href='https://cdn.staticneo.com/ew/f/fe/GrancelSewersFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>W. Block</a>, <a class='pic' href='https://cdn.staticneo.com/ew/2/2d/SewerEblockFIshingSpot2Map.jpg' target='_blank' rel='noopener'>E. Block entrance</a>)
+Yamany|A|Grancel Sewers - E. Block (<a class='pic' href='https://cdn.staticneo.com/ew/2/2d/SewerEblockFIshingSpot2Map.jpg' target='_blank' rel='noopener'>Entrance</a>, <a class='pic' href='https://cdn.staticneo.com/ew/0/04/SewerEblockFIshingSpot1Map.jpg' target='_blank' rel='noopener'>Near N. Block</a>)
+Tiger Rockfish|A|<a class='pic' href='https://cdn.staticneo.com/ew/0/04/SewerEblockFIshingSpot1Map.jpg' target='_blank' rel='noopener'>Grancel Sewers - E. Block (Near N. Block)</a>
+Liberl Carp|B|Grancel Sewers (W. Block, E. Block)
+Valleria Bass|B|<a class='pic' href='https://cdn.staticneo.com/ew/8/81/GrancelFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Grancel - Port</a>, <a class='pic' href='https://cdn.staticneo.com/ew/d/d6/GrancelFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Grancel - North Block</a>
+Rainbow Trout|B|Grancel (Port, North Block), <a class='pic' href='https://cdn.staticneo.com/ew/c/c1/GrancelFishingSpot3MapSCR.jpg' target='_blank' rel='noopener'>Erbe Scenic Route - Romal Pond</a>
+Carp|A|<a class='pic' href='https://cdn.staticneo.com/ew/0/04/SewerEblockFIshingSpot1Map.jpg' target='_blank' rel='noopener'>Grancel Sewers - E. Block (Near N. Block)</a>, <a class='pic' href='https://cdn.staticneo.com/ew/c/c1/GrancelFishingSpot3MapSCR.jpg' target='_blank' rel='noopener'>Romal Pond</a>
+Rockeater|B|Grancel Sewers (W. Block, E. Block entrance), Romal Pond
+Trout|B|<a class='pic' href='https://cdn.staticneo.com/ew/d/d6/GrancelFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Grancel - North Block</a>
+Salmon|A|<a class='pic' href='https://cdn.staticneo.com/ew/8/81/GrancelFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Grancel - Port</a> (now inaccessible), <a class='pic' href='https://cdn.staticneo.com/ew/d/d6/GrancelFishingSpot2MapSCR.jpg' target='_blank' rel='noopener'>Grancel - North Block</a> (Rank B)
+Eel|A|<a class='pic' href='https://cdn.staticneo.com/ew/c/c1/GrancelFishingSpot3MapSCR.jpg' target='_blank' rel='noopener'>Erbe Scenic Route - Romal Pond</a>
+Snakehead|B|<a class='pic' href='https://cdn.staticneo.com/ew/8/81/GrancelFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Grancel - Port</a> (now inaccessible), <a class='pic' href='https://cdn.staticneo.com/ew/6/66/ErbeRoyalVillaFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Erbe Royal Villa</a> (Rank C)
+Pearlglass|C|<a class='pic' href='https://cdn.staticneo.com/ew/6/66/ErbeRoyalVillaFishingSpot1MapSCR.jpg' target='_blank' rel='noopener'>Erbe Royal Villa</a>`)}]},
+{a:"Chapter end",t:"Chapter 3 complete",k:"story",
+ b:`<p>When you're ready to leave for Bose, go to the Landing Port north of the East Block. Chat with ${PA('3/39/AntonandRickySCR.jpg','Anton and Ricky')} beside the receptionist if you like, then talk to ${PA('2/26/ReceptionistFizCh3LocationSCR.jpg','Receptionist Fiz')} to board and end the chapter.</p>`+T("Trophy|Description|Rank",`A Mad Tea Party|Completed Chapter 3: A Mad Tea Party.|Bronze`)+H('Progression Tracker')+T("Category|Count",`Bracer Rank|169 BP (Rank D)
+Quest Completed|39
+Enemies|157
+Recipes|33
+Customized Dish|6
+Peculiar Dishes|33
+Fish|21
+Books Found|10
+Treasures Found|168`),
+ info:[{l:"BP breakdown",h:T("Quest|BP",`Lost Child at Erbe Royal Villa (main)|2 (+5) BP
+Threatening Letters Investigation (main)|3 BP
+Hunt for Renne (main)|3 BP
+Invitation Letter (main)|0 BP
+The 'Tea Party' (main)|4 (+3) BP
+Guest Gone Missing|5 BP
+Exhibit Enigma|4 BP
+Piscine Pilferer|4 BP
+Erbe Scenic Route Monster|4 BP
+Sewer Monster|4 BP
+Sewer Monster 2|4 BP
+Kirsche Avenue Monster|4 BP
+Chapter BP|49 BP
+Total BP|169 BP`)}]}
+
+];
+
+const NEXT={href:'ch4.html',label:'Chapter 4'};
+const NAV=[{"id": "pro", "label": "Prologue", "href": "index.html", "key": "tits2-prologue", "always": 1}, {"id": "ch1", "label": "Chapter 1", "href": "chapter1.html", "key": "tits2-ch1", "always": 1}, {"id": "ch2", "label": "Chapter 2", "href": "ch2.html", "key": "tits2-ch2"}, {"id": "ch3", "label": "Chapter 3", "href": "ch3.html", "key": "tits2-ch3"}, {"id": "ch4", "label": "Chapter 4", "href": "ch4.html", "key": "tits2-ch4"}];const CUR="ch3";
+
+let st={cur:0,view:null,views:{},subs:{},open:{}};
+try{const r=localStorage.getItem(KEY);if(r)st=Object.assign(st,JSON.parse(r))}catch(e){}
+st.open=st.open||{};st.views=st.views||{};if(st.view!=null){st.views[st.view]=1;st.view=null}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const sp=h=>h.replace(/\|\|(.+?)\|\|/g,'<span class="sp" tabindex="0" role="button" aria-label="Spoiler, click to reveal">$1</span>');
+const $=i=>document.getElementById(i);
+
+function card(i,viewing){
+  const s=S[i];
+  const subs=(s.subs||[]).map((x,j)=>{const k=i+'-'+j;return `<li><label><input type="checkbox" data-k="${k}" ${st.subs[k]?'checked':''}><span>${sp(x)}</span></label></li>`}).join('');
+  const tips=(s.tips||[]).map(x=>`<div class="tip">${sp(x)}</div>`).join('');
+  const info=(s.info||[]).map((x,j)=>`<details class="${x.s?'spoil':''}" data-o="${i}-${j}"${st.open[i+'-'+j]?' open':''}><summary>${tag(x.l)}${x.l}</summary><div>${sp(x.h)}</div></details>`).join('');
+  const btns=viewing
+    ?`<button class="primary" data-act="close" data-i="${i}">Close this step</button>`
+    :`<button class="primary" data-act="next">Done, show the next step</button>${i>0?'<button class="ghost" data-act="undo">Undo last step</button>':''}`;
+  return `<div class="card ${viewing?'viewing':''}"><div class="top"><div class="loc">Step ${i+1} · ${sp(s.a)}${viewing?' · completed':''}</div></div><h2>${ic(s.k)}${s.t}</h2>${(s.m||[]).length?`<details class="mapbox" data-o="${i}-m"${st.open[i+'-m']?' open':''}><summary><span class="tag t-map">Map</span>${s.m.length>1?"Area maps":"Area map"}</summary><div class="maps">${s.m.join("")}</div></details>`:""}${sp(s.b)}${subs?`<ul class="subs">${subs}</ul>`:''}${tips}${info}<div class="go">${btns}</div></div>`;
+}
+
+function chapnav(){
+  const el=$('chapnav');if(!el||typeof NAV==='undefined')return;
+  const g=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+  el.innerHTML=NAV.filter((x,i)=>x.always||x.id===CUR||g(x.key)||(i>0&&g('tits2-done-'+NAV[i-1].id))).map(x=>x.id===CUR?`<span class="cur" aria-current="page">${x.label}</span>`:`<a href="${x.href}"${x.ext?' target="_blank" rel="noopener"':''}>${x.label}</a>`).join('');
+}
+function render(){
+  const n=S.length,c=Math.min(st.cur,n);
+  if(c>=n&&typeof CUR!=='undefined'){try{localStorage.setItem('tits2-done-'+CUR,'1')}catch(e){}}
+  const nv=Object.keys(st.views).filter(k=>+k<c).length;
+  let h=(c?`<div class="bar2">${nv<c?'<button class="ghost small" data-act="expandall">Expand all completed steps</button>':''}${nv?`<button class="ghost small" data-act="collapseall">Collapse all open steps (${nv})</button>`:''}</div>`:'')+'<ol class="done">',lastA='';
+  for(let i=0;i<c;i++){
+    if(S[i].a!==lastA){h+=`<li class="zone">${sp(S[i].a)}</li>`;lastA=S[i].a}
+    h+= st.views[i]?`<li>${card(i,true)}</li>`:`<li><button data-view="${i}"><span class="tick">✓</span><span class="num">Step ${i+1}</span>${ic(S[i].k)}<span>${S[i].t}</span></button></li>`;
+  }
+  h+='</ol>';
+  const nx=(typeof NEXT!=="undefined"&&NEXT)?`<a class="primary nextbtn" href="${NEXT.href}"${NEXT.ext?' target="_blank" rel="noopener"':''}>Continue to ${NEXT.label} →</a>`:"";
+  h+= c<n?card(c,false):`<div class="card fin"><h2>${TITLE} done</h2><p>Every step is ticked off. Click any step above to look back at it.</p><div class="go" style="justify-content:center">${nx}<button class="ghost" data-act="undo">Undo last step</button></div></div>`;
+  $('app').innerHTML=h;
+  chapnav();
+}
+
+document.addEventListener('click',e=>{
+  const t=e.target;
+  if(t.closest('#lb')){$('lb').classList.remove('on');return}
+  const s=t.closest('.sp');
+  if(s&&!s.classList.contains('on')){s.classList.add('on');e.preventDefault();return}
+  if(t.matches('.shot img')){const im=$('lb').querySelector('img');im.src=t.src;im.alt=t.alt;$('lb').classList.add('on');return}
+  const v=t.closest('[data-view]');
+  if(v){st.views[+v.dataset.view]=1;save();render();return}
+  const a=t.closest('[data-act]');if(!a)return;
+  const act=a.dataset.act;
+  if(act==='next'){st.cur=Math.min(st.cur+1,S.length)}
+  if(act==='undo'){st.cur=Math.max(st.cur-1,0);delete st.views[st.cur]}
+  if(act==='close'){delete st.views[a.dataset.i]}
+  if(act==='collapseall'){st.views={};save();render();return}
+  if(act==='expandall'){const n=Math.min(st.cur,S.length);for(let i=0;i<n;i++)st.views[i]=1;save();render();return}
+  if(act==='collapse'){const p=a.dataset.i+'-';for(const k in st.open)if(k.startsWith(p))delete st.open[k];save();a.closest('.card').querySelectorAll('details[open]').forEach(d=>d.open=false);return}
+  save();render();
+  if(act!=='close')$('app').querySelector('.card:not(.viewing)')?.scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape')$('lb').classList.remove('on');
+  const s=e.target.closest?.('.sp');if(s&&(e.key==='Enter'||e.key===' ')){s.classList.add('on');e.preventDefault()}
+});
+document.addEventListener('change',e=>{const k=e.target.dataset?.k;if(k){st.subs[k]=e.target.checked;save()}});
+$('reset').addEventListener('click',()=>{st={cur:0,view:null,views:{},subs:{},open:{}};save();render()});
+document.addEventListener('toggle',e=>{const d=e.target;if(!d.matches||!d.matches('details[data-o]'))return;if(d.open)st.open[d.dataset.o]=1;else delete st.open[d.dataset.o];save()},true);
+render();
+}
+</script>
+</body>
+</html>
